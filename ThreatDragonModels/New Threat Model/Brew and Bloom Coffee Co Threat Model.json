@@ -1,0 +1,4498 @@
+{
+  "version": "2.6.2",
+  "summary": {
+    "title": "Brew & Bloom Coffee Co. Ordering Application",
+    "owner": "",
+    "description": "",
+    "id": 0
+  },
+  "detail": {
+    "contributors": [],
+    "diagrams": [
+      {
+        "version": "2.6.2",
+        "title": "Customer Places an Order",
+        "diagramType": "STRIDE",
+        "placeholder": "New STRIDE diagram description",
+        "thumbnail": "./public/content/images/thumbnail.stride.jpg",
+        "id": 0,
+        "cells": [
+          {
+            "position": {
+              "x": -160,
+              "y": 220
+            },
+            "size": {
+              "width": 150,
+              "height": 80
+            },
+            "attrs": {
+              "text": {
+                "text": "Frontend"
+              },
+              "body": {
+                "stroke": "red",
+                "strokeWidth": 2.5,
+                "strokeDasharray": null
+              }
+            },
+            "visible": true,
+            "shape": "actor",
+            "zIndex": 0,
+            "ports": {
+              "groups": {
+                "top": {
+                  "position": "top",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "right": {
+                  "position": "right",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "bottom": {
+                  "position": "bottom",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "left": {
+                  "position": "left",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                }
+              },
+              "items": [
+                {
+                  "group": "top",
+                  "id": "c66b7bec-a88b-4504-81ce-3292402a87b1"
+                },
+                {
+                  "group": "right",
+                  "id": "0c1c2278-2b4a-4d2b-acfa-e69f210f5339"
+                },
+                {
+                  "group": "bottom",
+                  "id": "d9082501-afd7-4491-9b06-422a9baac125"
+                },
+                {
+                  "group": "left",
+                  "id": "59a86f3a-b02a-45a1-b4d0-185fa8c0ff60"
+                }
+              ]
+            },
+            "id": "3e4229e5-75eb-4d9b-a9d4-c3cbad2653d7",
+            "data": {
+              "type": "tm.Actor",
+              "name": "Frontend",
+              "description": "",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": true,
+              "providesAuthentication": false,
+              "threats": [
+                {
+                  "status": "Open",
+                  "severity": "Medium",
+                  "title": "Customer Account Spoofing",
+                  "type": "Spoofing",
+                  "description": "An attacker could impersonate a legitimate customer to place fraudulent orders or access their order history.",
+                  "mitigation": "",
+                  "modelType": "STRIDE",
+                  "id": "ceb82c5d-e77e-4fd1-8c8d-025ca49e4d68",
+                  "score": "",
+                  "number": 1,
+                  "new": false
+                },
+                {
+                  "status": "Open",
+                  "severity": "Medium",
+                  "title": "Staff Account Spoofing",
+                  "type": "Spoofing",
+                  "description": "An attacker could impersonate staff to manipulate order statuses, access sales reports, or modify menu items and application configurations.",
+                  "mitigation": "",
+                  "modelType": "STRIDE",
+                  "id": "3d076571-582a-45ea-b9e5-e1a12c931900",
+                  "score": "",
+                  "number": 2,
+                  "new": false
+                },
+                {
+                  "status": "Open",
+                  "severity": "Medium",
+                  "title": "Web Application Server Spoofing",
+                  "type": "Spoofing",
+                  "description": "An attacker might set up a fraudulent web server to phish user credentials or intercept sensitive data.",
+                  "mitigation": "",
+                  "modelType": "STRIDE",
+                  "id": "772de914-316e-4cf6-9ae8-38cd6febc7a4",
+                  "score": "",
+                  "number": 3,
+                  "new": false
+                }
+              ]
+            }
+          },
+          {
+            "position": {
+              "x": 560,
+              "y": 210
+            },
+            "size": {
+              "width": 100,
+              "height": 100
+            },
+            "attrs": {
+              "text": {
+                "text": "Web Server Backend"
+              },
+              "body": {
+                "stroke": "red",
+                "strokeWidth": 2.5,
+                "strokeDasharray": null
+              }
+            },
+            "visible": true,
+            "shape": "process",
+            "zIndex": 0,
+            "ports": {
+              "groups": {
+                "top": {
+                  "position": "top",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "right": {
+                  "position": "right",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "bottom": {
+                  "position": "bottom",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "left": {
+                  "position": "left",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                }
+              },
+              "items": [
+                {
+                  "group": "top",
+                  "id": "7ad92251-c8f3-4d84-8398-ab06ce6ff4f3"
+                },
+                {
+                  "group": "right",
+                  "id": "5190b9a4-1812-4675-9253-37c094f23a67"
+                },
+                {
+                  "group": "bottom",
+                  "id": "36c2ae5a-dc57-4491-b7e2-9004f5beafc3"
+                },
+                {
+                  "group": "left",
+                  "id": "b206348b-2b24-4895-b523-0fe16a61a9cd"
+                }
+              ]
+            },
+            "id": "e6159ebd-01fb-4048-a6fa-d62048194cdc",
+            "data": {
+              "type": "tm.Process",
+              "name": "Web Server Backend",
+              "description": "",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": true,
+              "handlesCardPayment": false,
+              "handlesGoodsOrServices": false,
+              "isWebApplication": false,
+              "privilegeLevel": "",
+              "threats": [
+                {
+                  "status": "Open",
+                  "severity": "Medium",
+                  "title": "Customer Account Spoofing",
+                  "type": "Spoofing",
+                  "description": "An attacker could impersonate a legitimate customer to place fraudulent orders or access their order history.",
+                  "mitigation": "",
+                  "modelType": "STRIDE",
+                  "id": "3ff4f4e2-e086-4b42-873d-40d2847a15a1",
+                  "score": "",
+                  "number": 4,
+                  "new": false
+                },
+                {
+                  "status": "Open",
+                  "severity": "Medium",
+                  "title": "Staff Account Spoofing",
+                  "type": "Spoofing",
+                  "description": "An attacker could impersonate staff to manipulate order statuses, access sales reports, or modify menu items and application configurations.",
+                  "mitigation": "",
+                  "modelType": "STRIDE",
+                  "id": "2f3f83f6-3344-4cdf-8a6f-541f38af11dc",
+                  "score": "",
+                  "number": 5,
+                  "new": false
+                },
+                {
+                  "status": "Open",
+                  "severity": "Medium",
+                  "title": "Web Application Server Spoofing",
+                  "type": "Spoofing",
+                  "description": "An attacker might set up a fraudulent web server to phish user credentials or intercept sensitive data.",
+                  "mitigation": "",
+                  "modelType": "STRIDE",
+                  "id": "4b73402c-8a29-47c8-9518-dec9fc58f4d3",
+                  "score": "",
+                  "number": 6,
+                  "new": false
+                },
+                {
+                  "status": "Open",
+                  "severity": "Medium",
+                  "title": "Order Data Tampering",
+                  "type": "Tampering",
+                  "description": "An attacker could modify order details (e.g., items, quantities, prices, status) in transit or at rest.",
+                  "mitigation": "",
+                  "modelType": "STRIDE",
+                  "id": "418f48be-ef58-418c-a04b-565a33a12e4e",
+                  "score": "",
+                  "number": 7,
+                  "new": false
+                },
+                {
+                  "status": "Open",
+                  "severity": "Medium",
+                  "title": "Menu Data Tampering",
+                  "type": "Tampering",
+                  "description": "An attacker could alter menu item data (e.g., prices or descriptions) before it is stored in the database.",
+                  "mitigation": "",
+                  "modelType": "STRIDE",
+                  "id": "1dc818a0-6e0e-4c4f-95d7-4df893aaeefc",
+                  "score": "",
+                  "number": 8,
+                  "new": false
+                },
+                {
+                  "status": "Open",
+                  "severity": "Medium",
+                  "title": "Sales Report Tampering",
+                  "type": "Tampering",
+                  "description": "Unauthorized individuals could alter sales data in the MongoDB Database, leading to falsified reports.",
+                  "mitigation": "",
+                  "modelType": "STRIDE",
+                  "id": "3ec411f0-a708-49f0-a114-7164fea1e797",
+                  "score": "",
+                  "number": 9,
+                  "new": false
+                },
+                {
+                  "status": "Open",
+                  "severity": "Medium",
+                  "title": "Application Code/Configuration Tampering",
+                  "type": "Tampering",
+                  "description": "Malicious modification of the application’s source code, server configurations, or environment variables could introduce backdoors or disable security features.",
+                  "mitigation": "",
+                  "modelType": "STRIDE",
+                  "id": "0fcbcde1-19d5-4797-91e7-102a249f0f3f",
+                  "score": "",
+                  "number": 10,
+                  "new": false
+                },
+                {
+                  "status": "Open",
+                  "severity": "Medium",
+                  "title": "Fraudulent Order Repudiation",
+                  "type": "Repudiation",
+                  "description": "A customer could deny placing an order if insufficient logging and non-repudiation controls are in place.",
+                  "mitigation": "",
+                  "modelType": "STRIDE",
+                  "id": "9c7c265e-06c6-47b9-a4c8-6a3e5b301055",
+                  "score": "",
+                  "number": 11,
+                  "new": false
+                },
+                {
+                  "status": "Open",
+                  "severity": "Medium",
+                  "title": "Staff Action Repudiation",
+                  "type": "Repudiation",
+                  "description": "Staff members (Barista, Manager, Administrator) could deny performing actions if audit logs are insufficient, not immutable, or can be tampered with.",
+                  "mitigation": "",
+                  "modelType": "STRIDE",
+                  "id": "ff63b91e-0da7-4e12-896a-c4e100f10878",
+                  "score": "",
+                  "number": 12,
+                  "new": false
+                },
+                {
+                  "status": "Open",
+                  "severity": "High",
+                  "title": "Customer PII Disclosure",
+                  "type": "Information Disclosure",
+                  "description": "Unauthorized access to customer names, contact details, delivery addresses, and order history.",
+                  "mitigation": "",
+                  "modelType": "STRIDE",
+                  "id": "9c730697-a294-443e-9f85-3c4ee71a9f7b",
+                  "score": "",
+                  "number": 13,
+                  "new": false
+                },
+                {
+                  "status": "Open",
+                  "severity": "High",
+                  "title": "Staff Credential Disclosure",
+                  "type": "Information Disclosure",
+                  "description": "Exposure of usernames, passwords, or session tokens for staff members due to insecure storage or unencrypted transmission.",
+                  "mitigation": "",
+                  "modelType": "STRIDE",
+                  "id": "9e6a2c44-787c-4763-8767-cc32a93a792e",
+                  "score": "",
+                  "number": 14,
+                  "new": false
+                },
+                {
+                  "status": "Open",
+                  "severity": "Medium",
+                  "title": "Application Code and Configuration Disclosure",
+                  "type": "Information Disclosure",
+                  "description": "Exposure of source code, server configurations, environment variables, or API keys.",
+                  "mitigation": "",
+                  "modelType": "STRIDE",
+                  "id": "5f230957-5d4e-4ca3-bc3d-fc62fa0e2fb0",
+                  "score": "",
+                  "number": 15,
+                  "new": false
+                },
+                {
+                  "status": "Open",
+                  "severity": "Medium",
+                  "title": "Sales Data Disclosure",
+                  "type": "Information Disclosure",
+                  "description": "Unauthorized access to sales reports or underlying aggregated sales data.",
+                  "mitigation": "",
+                  "modelType": "STRIDE",
+                  "id": "cdb7c8ae-f58a-4f63-8cc1-463a55f89f25",
+                  "score": "",
+                  "number": 16,
+                  "new": false
+                },
+                {
+                  "status": "Open",
+                  "severity": "Medium",
+                  "title": "Web Application Server DoS",
+                  "type": "Denial of Service (DoS)",
+                  "description": "An attacker could flood the Web Application Server with excessive requests, making it unavailable.",
+                  "mitigation": "",
+                  "modelType": "STRIDE",
+                  "id": "77076b5c-2b49-4271-919c-13e016c04967",
+                  "score": "",
+                  "number": 17,
+                  "new": false
+                },
+                {
+                  "status": "Open",
+                  "severity": "Low",
+                  "title": "MongoDB Database DoS",
+                  "type": "Denial of Service (DoS)",
+                  "description": "Malicious or poorly optimized queries could overload the database, making it unresponsive.",
+                  "mitigation": "",
+                  "modelType": "STRIDE",
+                  "id": "c04d2aaa-49d8-46b5-beda-9536a55721bf",
+                  "score": "",
+                  "number": 18,
+                  "new": false
+                },
+                {
+                  "status": "Open",
+                  "severity": "High",
+                  "title": "Customer to Staff Privilege Escalation",
+                  "type": "Elevation of Privilege",
+                  "description": "A customer could exploit a vulnerability to gain unauthorized access to Barista, Manager, or Administrator functionalities.",
+                  "mitigation": "",
+                  "modelType": "STRIDE",
+                  "id": "7d950869-6c39-45d2-bec7-12ff9c683037",
+                  "score": "",
+                  "number": 19,
+                  "new": false
+                },
+                {
+                  "status": "Open",
+                  "severity": "High",
+                  "title": "Barista/Manager to Administrator Privilege Escalation",
+                  "type": "Elevation of Privilege",
+                  "description": "A Barista or Manager could exploit a vulnerability to gain Administrator privileges.",
+                  "mitigation": "",
+                  "modelType": "STRIDE",
+                  "id": "3c5e259d-4045-405c-abb3-9329f859a1f4",
+                  "score": "",
+                  "number": 20,
+                  "new": false
+                },
+                {
+                  "status": "Open",
+                  "severity": "Medium",
+                  "title": "Horizontal Privilege Escalation",
+                  "type": "Elevation of Privilege",
+                  "description": "Gaining unauthorized access to another user’s account within the same privilege level.",
+                  "mitigation": "",
+                  "modelType": "STRIDE",
+                  "id": "b3d07878-99bd-4bf0-86f5-63f17d3101d3",
+                  "score": "",
+                  "number": 21,
+                  "new": false
+                }
+              ]
+            }
+          },
+          {
+            "position": {
+              "x": 535,
+              "y": 640
+            },
+            "size": {
+              "width": 150,
+              "height": 75
+            },
+            "attrs": {
+              "text": {
+                "text": "Database"
+              },
+              "topLine": {
+                "stroke": "red",
+                "strokeWidth": 2.5,
+                "strokeDasharray": null
+              },
+              "bottomLine": {
+                "stroke": "red",
+                "strokeWidth": 2.5,
+                "strokeDasharray": null
+              }
+            },
+            "visible": true,
+            "shape": "store",
+            "zIndex": 0,
+            "ports": {
+              "groups": {
+                "top": {
+                  "position": "top",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "right": {
+                  "position": "right",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "bottom": {
+                  "position": "bottom",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "left": {
+                  "position": "left",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                }
+              },
+              "items": [
+                {
+                  "group": "top",
+                  "id": "ebac447d-c19f-43a3-83b1-9b97c31d6920"
+                },
+                {
+                  "group": "right",
+                  "id": "fb4a69b6-7d24-4b8d-8246-7ad1f080e1ae"
+                },
+                {
+                  "group": "bottom",
+                  "id": "d1c880fb-f548-49b1-87e3-08d5f5094f64"
+                },
+                {
+                  "group": "left",
+                  "id": "7f29fdf2-43eb-4891-b3dd-34086feec488"
+                }
+              ]
+            },
+            "id": "f6df5aca-ea3e-431a-8844-0974f2d6f1ba",
+            "data": {
+              "type": "tm.Store",
+              "name": "Database",
+              "description": "",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": true,
+              "isALog": false,
+              "isEncrypted": false,
+              "isSigned": false,
+              "storesCredentials": false,
+              "storesInventory": false,
+              "threats": [
+                {
+                  "status": "Open",
+                  "severity": "Medium",
+                  "title": "Customer Account Spoofing",
+                  "type": "Spoofing",
+                  "description": "An attacker could impersonate a legitimate customer to place fraudulent orders or access their order history.",
+                  "mitigation": "",
+                  "modelType": "STRIDE",
+                  "id": "d280c913-a184-4547-9aa7-3ea7cee88c46",
+                  "score": "",
+                  "number": 22,
+                  "new": false
+                },
+                {
+                  "status": "Open",
+                  "severity": "Medium",
+                  "title": "Staff Account Spoofing",
+                  "type": "Spoofing",
+                  "description": "An attacker could impersonate staff to manipulate order statuses, access sales reports, or modify menu items and application configurations.",
+                  "mitigation": "",
+                  "modelType": "STRIDE",
+                  "id": "a7872311-8c21-4e41-af9f-3167ead0e007",
+                  "score": "",
+                  "number": 23,
+                  "new": false
+                },
+                {
+                  "status": "Open",
+                  "severity": "Medium",
+                  "title": "Order Data Tampering",
+                  "type": "Tampering",
+                  "description": "An attacker could modify order details (e.g., items, quantities, prices, status) in transit or at rest.",
+                  "mitigation": "",
+                  "modelType": "STRIDE",
+                  "id": "66f22c65-ee18-47c1-9c5a-4c102a09ab9f",
+                  "score": "",
+                  "number": 24,
+                  "new": false
+                },
+                {
+                  "status": "Open",
+                  "severity": "Medium",
+                  "title": "Menu Data Tampering",
+                  "type": "Tampering",
+                  "description": "An attacker could alter menu item data (e.g., prices or descriptions) before it is stored in the database.",
+                  "mitigation": "",
+                  "modelType": "STRIDE",
+                  "id": "40c3026c-5414-4942-a306-10d1358b1e75",
+                  "score": "",
+                  "number": 25,
+                  "new": false
+                },
+                {
+                  "status": "Open",
+                  "severity": "Medium",
+                  "title": "Sales Report Tampering",
+                  "type": "Tampering",
+                  "description": "Unauthorized individuals could alter sales data in the MongoDB Database, leading to falsified reports.",
+                  "mitigation": "",
+                  "modelType": "STRIDE",
+                  "id": "21f47429-3315-4eb2-b7af-19dd49f10b8d",
+                  "score": "",
+                  "number": 26,
+                  "new": false
+                },
+                {
+                  "status": "Open",
+                  "severity": "Medium",
+                  "title": "Fraudulent Order Repudiation",
+                  "type": "Repudiation",
+                  "description": "A customer could deny placing an order if insufficient logging and non-repudiation controls are in place.",
+                  "mitigation": "",
+                  "modelType": "STRIDE",
+                  "id": "3bf4e763-16a2-4563-b194-2d4526cdbe53",
+                  "score": "",
+                  "number": 27,
+                  "new": false
+                },
+                {
+                  "status": "Open",
+                  "severity": "Medium",
+                  "title": "Staff Action Repudiation",
+                  "type": "Repudiation",
+                  "description": "Staff members (Barista, Manager, Administrator) could deny performing actions if audit logs are insufficient, not immutable, or can be tampered with.",
+                  "mitigation": "",
+                  "modelType": "STRIDE",
+                  "id": "b8cd467d-8dc9-4d9e-852f-fb58a9a04154",
+                  "score": "",
+                  "number": 28,
+                  "new": false
+                },
+                {
+                  "status": "Open",
+                  "severity": "High",
+                  "title": "Customer PII Disclosure",
+                  "type": "Information Disclosure",
+                  "description": "Unauthorized access to customer names, contact details, delivery addresses, and order history.",
+                  "mitigation": "",
+                  "modelType": "STRIDE",
+                  "id": "c2408f13-33f3-4bd9-a00a-1eaf3b0b1522",
+                  "score": "",
+                  "number": 29,
+                  "new": false
+                },
+                {
+                  "status": "Open",
+                  "severity": "High",
+                  "title": "Staff Credential Disclosure",
+                  "type": "Information Disclosure",
+                  "description": "Exposure of usernames, passwords, or session tokens for staff members due to insecure storage or unencrypted transmission.",
+                  "mitigation": "",
+                  "modelType": "STRIDE",
+                  "id": "d93498e4-31df-4c23-a19a-70d882edeeec",
+                  "score": "",
+                  "number": 30,
+                  "new": false
+                },
+                {
+                  "status": "Open",
+                  "severity": "Medium",
+                  "title": "Sales Data Disclosure",
+                  "type": "Information Disclosure",
+                  "description": "Unauthorized access to sales reports or underlying aggregated sales data.",
+                  "mitigation": "",
+                  "modelType": "STRIDE",
+                  "id": "ea3fc377-6c29-40b5-8f9f-f7fc7f37c926",
+                  "score": "",
+                  "number": 31,
+                  "new": false
+                },
+                {
+                  "status": "Open",
+                  "severity": "Low",
+                  "title": "MongoDB Database DoS",
+                  "type": "Denial of Service (DoS)",
+                  "description": "Malicious or poorly optimized queries could overload the database, making it unresponsive.",
+                  "mitigation": "",
+                  "modelType": "STRIDE",
+                  "id": "0a416234-3c7b-4068-a9a2-1d9fa98c1954",
+                  "score": "",
+                  "number": 32,
+                  "new": false
+                }
+              ]
+            }
+          },
+          {
+            "shape": "trust-boundary-curve",
+            "width": 200,
+            "height": 100,
+            "zIndex": -1,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Boundary",
+              "name": "Client/Server",
+              "description": "",
+              "isTrustBoundary": true,
+              "hasOpenThreats": false,
+              "crossingFlows": [],
+              "containedElements": []
+            },
+            "labels": [
+              "Client/Server"
+            ],
+            "id": "bcc7ab11-258a-4569-86bd-eb7c61dbe71a",
+            "source": {
+              "x": 110,
+              "y": 0
+            },
+            "target": {
+              "x": 110,
+              "y": 560
+            },
+            "vertices": []
+          },
+          {
+            "shape": "trust-boundary-curve",
+            "width": 200,
+            "height": 100,
+            "zIndex": -1,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Boundary",
+              "name": "Server/DB",
+              "description": "",
+              "isTrustBoundary": true,
+              "hasOpenThreats": false,
+              "crossingFlows": [],
+              "containedElements": []
+            },
+            "labels": [
+              "Server/DB"
+            ],
+            "id": "59b3177d-9764-45de-98bd-081323df586f",
+            "source": {
+              "x": -160,
+              "y": 560
+            },
+            "target": {
+              "x": 900,
+              "y": 560
+            },
+            "vertices": []
+          },
+          {
+            "position": {
+              "x": 1260,
+              "y": 220
+            },
+            "size": {
+              "width": 150,
+              "height": 80
+            },
+            "attrs": {
+              "text": {
+                "text": "Payment Gateway"
+              },
+              "body": {
+                "stroke": "#333333",
+                "strokeWidth": 1.5,
+                "strokeDasharray": null
+              }
+            },
+            "visible": true,
+            "shape": "actor",
+            "zIndex": 0,
+            "ports": {
+              "groups": {
+                "top": {
+                  "position": "top",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "right": {
+                  "position": "right",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "bottom": {
+                  "position": "bottom",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "left": {
+                  "position": "left",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                }
+              },
+              "items": [
+                {
+                  "group": "top",
+                  "id": "8b28cba5-c4d1-4b4f-ad8c-3b6567960e7e"
+                },
+                {
+                  "group": "right",
+                  "id": "77daafe1-b872-4d3c-b3fe-963f1fa7701c"
+                },
+                {
+                  "group": "bottom",
+                  "id": "15a5767d-f1da-4596-932e-94c52e89a79e"
+                },
+                {
+                  "group": "left",
+                  "id": "dd92a2ff-9bf1-469c-8e26-ea635e509a00"
+                }
+              ]
+            },
+            "id": "47faa2c0-722d-41fd-9a4b-63e300a1c288",
+            "data": {
+              "type": "tm.Actor",
+              "name": "Payment Gateway",
+              "description": "",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "providesAuthentication": false,
+              "threats": []
+            }
+          },
+          {
+            "shape": "trust-boundary-curve",
+            "width": 200,
+            "height": 100,
+            "zIndex": -1,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Boundary",
+              "name": "Server/Payment",
+              "description": "",
+              "isTrustBoundary": true,
+              "hasOpenThreats": false,
+              "crossingFlows": [],
+              "containedElements": []
+            },
+            "labels": [
+              "Server/Payment"
+            ],
+            "id": "0021db5c-ecb5-4e54-9bd9-46572c061512",
+            "source": {
+              "x": 760,
+              "y": 0
+            },
+            "target": {
+              "x": 760,
+              "y": 560
+            },
+            "vertices": []
+          },
+          {
+            "shape": "flow",
+            "attrs": {
+              "line": {
+                "stroke": "#333333",
+                "targetMarker": {
+                  "name": "block"
+                },
+                "sourceMarker": {
+                  "name": ""
+                },
+                "strokeDasharray": null
+              }
+            },
+            "width": 200,
+            "height": 100,
+            "zIndex": 10,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Flow",
+              "name": "1.1 order details",
+              "description": "",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "isBidirectional": false,
+              "isEncrypted": false,
+              "isPublicNetwork": false,
+              "protocol": "",
+              "threats": [],
+              "trustBoundaryIds": []
+            },
+            "labels": [
+              "1.1 order details"
+            ],
+            "id": "502848e4-020a-4d29-8352-d5bd0d55544e",
+            "source": {
+              "cell": "3e4229e5-75eb-4d9b-a9d4-c3cbad2653d7"
+            },
+            "target": {
+              "cell": "e6159ebd-01fb-4048-a6fa-d62048194cdc"
+            },
+            "vertices": [
+              {
+                "x": 360,
+                "y": 150
+              }
+            ]
+          },
+          {
+            "shape": "flow",
+            "attrs": {
+              "line": {
+                "stroke": "#333333",
+                "targetMarker": {
+                  "name": "block"
+                },
+                "sourceMarker": {
+                  "name": ""
+                },
+                "strokeDasharray": null
+              }
+            },
+            "width": 200,
+            "height": 100,
+            "zIndex": 10,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Flow",
+              "name": "1.3 tokenized payment information",
+              "description": "",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "isBidirectional": false,
+              "isEncrypted": false,
+              "isPublicNetwork": false,
+              "protocol": "",
+              "threats": [],
+              "trustBoundaryIds": []
+            },
+            "labels": [
+              "1.3 tokenized payment information"
+            ],
+            "id": "b1d83c11-da4c-4b73-b0eb-7ce187a0d003",
+            "source": {
+              "cell": "e6159ebd-01fb-4048-a6fa-d62048194cdc"
+            },
+            "target": {
+              "cell": "47faa2c0-722d-41fd-9a4b-63e300a1c288"
+            },
+            "vertices": [
+              {
+                "x": 1010,
+                "y": 150
+              }
+            ]
+          },
+          {
+            "shape": "flow",
+            "attrs": {
+              "line": {
+                "stroke": "#333333",
+                "targetMarker": {
+                  "name": "block"
+                },
+                "sourceMarker": {
+                  "name": ""
+                },
+                "strokeDasharray": null
+              }
+            },
+            "width": 200,
+            "height": 100,
+            "zIndex": 10,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Flow",
+              "name": "1.4 transaction response (success/failure)",
+              "description": "",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "isBidirectional": false,
+              "isEncrypted": false,
+              "isPublicNetwork": false,
+              "protocol": "",
+              "threats": [],
+              "trustBoundaryIds": []
+            },
+            "labels": [
+              "1.4 transaction response (success/failure)"
+            ],
+            "id": "583193fc-b992-40bc-b37c-64552a73a3b4",
+            "source": {
+              "cell": "47faa2c0-722d-41fd-9a4b-63e300a1c288"
+            },
+            "target": {
+              "cell": "e6159ebd-01fb-4048-a6fa-d62048194cdc"
+            },
+            "vertices": [
+              {
+                "x": 1010,
+                "y": 380
+              }
+            ]
+          },
+          {
+            "shape": "flow",
+            "attrs": {
+              "line": {
+                "stroke": "#333333",
+                "targetMarker": {
+                  "name": "block"
+                },
+                "sourceMarker": {
+                  "name": ""
+                },
+                "strokeDasharray": null
+              }
+            },
+            "width": 200,
+            "height": 100,
+            "zIndex": 10,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Flow",
+              "name": "1.5 new order details and payment status",
+              "description": "",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "isBidirectional": false,
+              "isEncrypted": false,
+              "isPublicNetwork": false,
+              "protocol": "",
+              "threats": [],
+              "trustBoundaryIds": []
+            },
+            "labels": [
+              "1.5 new order details and payment status"
+            ],
+            "id": "66cf2116-2512-43a3-bd5e-8b3a441f8384",
+            "source": {
+              "cell": "e6159ebd-01fb-4048-a6fa-d62048194cdc"
+            },
+            "target": {
+              "cell": "f6df5aca-ea3e-431a-8844-0974f2d6f1ba"
+            },
+            "vertices": []
+          },
+          {
+            "shape": "flow",
+            "attrs": {
+              "line": {
+                "stroke": "#333333",
+                "targetMarker": {
+                  "name": "block"
+                },
+                "sourceMarker": {
+                  "name": ""
+                },
+                "strokeDasharray": null
+              }
+            },
+            "width": 200,
+            "height": 100,
+            "zIndex": 10,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Flow",
+              "name": "1.7 order confirmation and status update",
+              "description": "",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "isBidirectional": false,
+              "isEncrypted": false,
+              "isPublicNetwork": false,
+              "protocol": "",
+              "threats": [],
+              "trustBoundaryIds": []
+            },
+            "labels": [
+              "1.7 order confirmation and status update"
+            ],
+            "id": "c9e8c673-86ea-4e2c-a9f0-a41c73a5433a",
+            "source": {
+              "cell": "e6159ebd-01fb-4048-a6fa-d62048194cdc"
+            },
+            "target": {
+              "cell": "3e4229e5-75eb-4d9b-a9d4-c3cbad2653d7"
+            },
+            "vertices": [
+              {
+                "x": 360,
+                "y": 380
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "version": "2.6.2",
+        "title": "Barista Updates Order Status",
+        "diagramType": "STRIDE",
+        "placeholder": "New STRIDE diagram description",
+        "thumbnail": "./public/content/images/thumbnail.stride.jpg",
+        "id": 1,
+        "cells": [
+          {
+            "position": {
+              "x": -160,
+              "y": 220
+            },
+            "size": {
+              "width": 150,
+              "height": 80
+            },
+            "attrs": {
+              "text": {
+                "text": "Frontend"
+              },
+              "body": {
+                "stroke": "red",
+                "strokeWidth": 2.5,
+                "strokeDasharray": null
+              }
+            },
+            "visible": true,
+            "shape": "actor",
+            "zIndex": 0,
+            "ports": {
+              "groups": {
+                "top": {
+                  "position": "top",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "right": {
+                  "position": "right",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "bottom": {
+                  "position": "bottom",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "left": {
+                  "position": "left",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                }
+              },
+              "items": [
+                {
+                  "group": "top",
+                  "id": "3e1cde30-2cc5-42ec-91e1-e3ee17509aa5"
+                },
+                {
+                  "group": "right",
+                  "id": "d8884ce7-9860-4cc0-b246-b1bce8ec1e71"
+                },
+                {
+                  "group": "bottom",
+                  "id": "da27c1f9-677a-4e07-9b17-d896f8c429b3"
+                },
+                {
+                  "group": "left",
+                  "id": "40d422e2-421e-466d-9856-5f088cf49c4a"
+                }
+              ]
+            },
+            "id": "dd4eb707-82f2-455f-aeb2-06f0aa154799",
+            "data": {
+              "type": "tm.Actor",
+              "name": "Frontend",
+              "description": "",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": true,
+              "providesAuthentication": false,
+              "threats": [
+                {
+                  "status": "Open",
+                  "severity": "Medium",
+                  "title": "Customer Account Spoofing",
+                  "type": "Spoofing",
+                  "description": "An attacker could impersonate a legitimate customer to place fraudulent orders or access their order history.",
+                  "mitigation": "",
+                  "modelType": "STRIDE",
+                  "id": "e0924565-9e1c-44e9-91eb-174bb60d011f",
+                  "score": "",
+                  "number": 33,
+                  "new": false
+                },
+                {
+                  "status": "Open",
+                  "severity": "Medium",
+                  "title": "Staff Account Spoofing",
+                  "type": "Spoofing",
+                  "description": "An attacker could impersonate staff to manipulate order statuses, access sales reports, or modify menu items and application configurations.",
+                  "mitigation": "",
+                  "modelType": "STRIDE",
+                  "id": "0cf0b6c1-cc37-4ba5-8dfb-86bf7b3f074f",
+                  "score": "",
+                  "number": 34,
+                  "new": false
+                },
+                {
+                  "status": "Open",
+                  "severity": "Medium",
+                  "title": "Web Application Server Spoofing",
+                  "type": "Spoofing",
+                  "description": "An attacker might set up a fraudulent web server to phish user credentials or intercept sensitive data.",
+                  "mitigation": "",
+                  "modelType": "STRIDE",
+                  "id": "1982525c-de55-412e-aff3-37953f83d52d",
+                  "score": "",
+                  "number": 35,
+                  "new": false
+                }
+              ]
+            }
+          },
+          {
+            "position": {
+              "x": 560,
+              "y": 210
+            },
+            "size": {
+              "width": 100,
+              "height": 100
+            },
+            "attrs": {
+              "text": {
+                "text": "Web Server Backend"
+              },
+              "body": {
+                "stroke": "red",
+                "strokeWidth": 2.5,
+                "strokeDasharray": null
+              }
+            },
+            "visible": true,
+            "shape": "process",
+            "zIndex": 0,
+            "ports": {
+              "groups": {
+                "top": {
+                  "position": "top",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "right": {
+                  "position": "right",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "bottom": {
+                  "position": "bottom",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "left": {
+                  "position": "left",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                }
+              },
+              "items": [
+                {
+                  "group": "top",
+                  "id": "f0c09b65-c0d5-41c1-8a19-a60ae6480f33"
+                },
+                {
+                  "group": "right",
+                  "id": "572efbca-fbb6-4014-8c29-f5d43b463f47"
+                },
+                {
+                  "group": "bottom",
+                  "id": "3a1a52f5-645f-4dc6-a474-112f9b2ddb33"
+                },
+                {
+                  "group": "left",
+                  "id": "8020e973-49ad-4d5d-bc02-c867f052436f"
+                }
+              ]
+            },
+            "id": "bce77c85-4571-4178-9e14-bd9324aa1513",
+            "data": {
+              "type": "tm.Process",
+              "name": "Web Server Backend",
+              "description": "",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": true,
+              "handlesCardPayment": false,
+              "handlesGoodsOrServices": false,
+              "isWebApplication": false,
+              "privilegeLevel": "",
+              "threats": [
+                {
+                  "status": "Open",
+                  "severity": "Medium",
+                  "title": "Customer Account Spoofing",
+                  "type": "Spoofing",
+                  "description": "An attacker could impersonate a legitimate customer to place fraudulent orders or access their order history.",
+                  "mitigation": "",
+                  "modelType": "STRIDE",
+                  "id": "22af5aa8-aafb-4098-9b27-968d6ba72833",
+                  "score": "",
+                  "number": 36,
+                  "new": false
+                },
+                {
+                  "status": "Open",
+                  "severity": "Medium",
+                  "title": "Staff Account Spoofing",
+                  "type": "Spoofing",
+                  "description": "An attacker could impersonate staff to manipulate order statuses, access sales reports, or modify menu items and application configurations.",
+                  "mitigation": "",
+                  "modelType": "STRIDE",
+                  "id": "9e76f414-127a-4fab-948b-f4fe59480a81",
+                  "score": "",
+                  "number": 37,
+                  "new": false
+                },
+                {
+                  "status": "Open",
+                  "severity": "Medium",
+                  "title": "Web Application Server Spoofing",
+                  "type": "Spoofing",
+                  "description": "An attacker might set up a fraudulent web server to phish user credentials or intercept sensitive data.",
+                  "mitigation": "",
+                  "modelType": "STRIDE",
+                  "id": "c55f9719-8263-4576-b914-28a6c4a55714",
+                  "score": "",
+                  "number": 38,
+                  "new": false
+                },
+                {
+                  "status": "Open",
+                  "severity": "Medium",
+                  "title": "Order Data Tampering",
+                  "type": "Tampering",
+                  "description": "An attacker could modify order details (e.g., items, quantities, prices, status) in transit or at rest.",
+                  "mitigation": "",
+                  "modelType": "STRIDE",
+                  "id": "20734c96-cdc7-4bd6-acaa-84139f0b0b98",
+                  "score": "",
+                  "number": 39,
+                  "new": false
+                },
+                {
+                  "status": "Open",
+                  "severity": "Medium",
+                  "title": "Menu Data Tampering",
+                  "type": "Tampering",
+                  "description": "An attacker could alter menu item data (e.g., prices or descriptions) before it is stored in the database.",
+                  "mitigation": "",
+                  "modelType": "STRIDE",
+                  "id": "4ca6ae9e-168b-4126-9cf3-f9e8123d3e59",
+                  "score": "",
+                  "number": 40,
+                  "new": false
+                },
+                {
+                  "status": "Open",
+                  "severity": "Medium",
+                  "title": "Sales Report Tampering",
+                  "type": "Tampering",
+                  "description": "Unauthorized individuals could alter sales data in the MongoDB Database, leading to falsified reports.",
+                  "mitigation": "",
+                  "modelType": "STRIDE",
+                  "id": "e70f9330-4082-472c-91a7-b2d4166dfa0a",
+                  "score": "",
+                  "number": 41,
+                  "new": false
+                },
+                {
+                  "status": "Open",
+                  "severity": "Medium",
+                  "title": "Application Code/Configuration Tampering",
+                  "type": "Tampering",
+                  "description": "Malicious modification of the application’s source code, server configurations, or environment variables could introduce backdoors or disable security features.",
+                  "mitigation": "",
+                  "modelType": "STRIDE",
+                  "id": "d555dbd6-eebd-44a7-a4c7-547d34d00891",
+                  "score": "",
+                  "number": 42,
+                  "new": false
+                },
+                {
+                  "status": "Open",
+                  "severity": "Medium",
+                  "title": "Fraudulent Order Repudiation",
+                  "type": "Repudiation",
+                  "description": "A customer could deny placing an order if insufficient logging and non-repudiation controls are in place.",
+                  "mitigation": "",
+                  "modelType": "STRIDE",
+                  "id": "b5093297-1ddd-4ef4-8839-b656b56d848e",
+                  "score": "",
+                  "number": 43,
+                  "new": false
+                },
+                {
+                  "status": "Open",
+                  "severity": "Medium",
+                  "title": "Staff Action Repudiation",
+                  "type": "Repudiation",
+                  "description": "Staff members (Barista, Manager, Administrator) could deny performing actions if audit logs are insufficient, not immutable, or can be tampered with.",
+                  "mitigation": "",
+                  "modelType": "STRIDE",
+                  "id": "6c69b5ef-e508-499e-b11b-8771791ce0a2",
+                  "score": "",
+                  "number": 44,
+                  "new": false
+                },
+                {
+                  "status": "Open",
+                  "severity": "High",
+                  "title": "Customer PII Disclosure",
+                  "type": "Information Disclosure",
+                  "description": "Unauthorized access to customer names, contact details, delivery addresses, and order history.",
+                  "mitigation": "",
+                  "modelType": "STRIDE",
+                  "id": "6eb51de2-a2c8-48ab-bfcb-4a5e3aaa92cd",
+                  "score": "",
+                  "number": 45,
+                  "new": false
+                },
+                {
+                  "status": "Open",
+                  "severity": "High",
+                  "title": "Staff Credential Disclosure",
+                  "type": "Information Disclosure",
+                  "description": "Exposure of usernames, passwords, or session tokens for staff members due to insecure storage or unencrypted transmission.",
+                  "mitigation": "",
+                  "modelType": "STRIDE",
+                  "id": "1b63746f-6658-4eb1-adb7-1bda29b40ed0",
+                  "score": "",
+                  "number": 46,
+                  "new": false
+                },
+                {
+                  "status": "Open",
+                  "severity": "Medium",
+                  "title": "Application Code and Configuration Disclosure",
+                  "type": "Information Disclosure",
+                  "description": "Exposure of source code, server configurations, environment variables, or API keys.",
+                  "mitigation": "",
+                  "modelType": "STRIDE",
+                  "id": "bbdeba4e-bc71-413f-a3cb-4db540899c09",
+                  "score": "",
+                  "number": 47,
+                  "new": false
+                },
+                {
+                  "status": "Open",
+                  "severity": "Medium",
+                  "title": "Sales Data Disclosure",
+                  "type": "Information Disclosure",
+                  "description": "Unauthorized access to sales reports or underlying aggregated sales data.",
+                  "mitigation": "",
+                  "modelType": "STRIDE",
+                  "id": "8fb90333-c463-46f4-984f-c4fec35a3d93",
+                  "score": "",
+                  "number": 48,
+                  "new": false
+                },
+                {
+                  "status": "Open",
+                  "severity": "Medium",
+                  "title": "Web Application Server DoS",
+                  "type": "Denial of Service (DoS)",
+                  "description": "An attacker could flood the Web Application Server with excessive requests, making it unavailable.",
+                  "mitigation": "",
+                  "modelType": "STRIDE",
+                  "id": "da804635-84c0-430a-a557-d41a40ee8027",
+                  "score": "",
+                  "number": 49,
+                  "new": false
+                },
+                {
+                  "status": "Open",
+                  "severity": "Low",
+                  "title": "MongoDB Database DoS",
+                  "type": "Denial of Service (DoS)",
+                  "description": "Malicious or poorly optimized queries could overload the database, making it unresponsive.",
+                  "mitigation": "",
+                  "modelType": "STRIDE",
+                  "id": "254f5157-8c06-4d13-b905-3115211a5d4c",
+                  "score": "",
+                  "number": 50,
+                  "new": false
+                },
+                {
+                  "status": "Open",
+                  "severity": "High",
+                  "title": "Customer to Staff Privilege Escalation",
+                  "type": "Elevation of Privilege",
+                  "description": "A customer could exploit a vulnerability to gain unauthorized access to Barista, Manager, or Administrator functionalities.",
+                  "mitigation": "",
+                  "modelType": "STRIDE",
+                  "id": "4f1de7f2-5618-4f62-9005-4260c75a0340",
+                  "score": "",
+                  "number": 51,
+                  "new": false
+                },
+                {
+                  "status": "Open",
+                  "severity": "High",
+                  "title": "Barista/Manager to Administrator Privilege Escalation",
+                  "type": "Elevation of Privilege",
+                  "description": "A Barista or Manager could exploit a vulnerability to gain Administrator privileges.",
+                  "mitigation": "",
+                  "modelType": "STRIDE",
+                  "id": "62ad2313-ccc8-42a0-a4a9-91469b498eec",
+                  "score": "",
+                  "number": 52,
+                  "new": false
+                },
+                {
+                  "status": "Open",
+                  "severity": "Medium",
+                  "title": "Horizontal Privilege Escalation",
+                  "type": "Elevation of Privilege",
+                  "description": "Gaining unauthorized access to another user’s account within the same privilege level.",
+                  "mitigation": "",
+                  "modelType": "STRIDE",
+                  "id": "c1274a62-4691-4ede-a18e-9c5860a60a25",
+                  "score": "",
+                  "number": 53,
+                  "new": false
+                }
+              ]
+            }
+          },
+          {
+            "position": {
+              "x": 535,
+              "y": 640
+            },
+            "size": {
+              "width": 150,
+              "height": 75
+            },
+            "attrs": {
+              "text": {
+                "text": "Database"
+              },
+              "topLine": {
+                "stroke": "red",
+                "strokeWidth": 2.5,
+                "strokeDasharray": null
+              },
+              "bottomLine": {
+                "stroke": "red",
+                "strokeWidth": 2.5,
+                "strokeDasharray": null
+              }
+            },
+            "visible": true,
+            "shape": "store",
+            "zIndex": 0,
+            "ports": {
+              "groups": {
+                "top": {
+                  "position": "top",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "right": {
+                  "position": "right",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "bottom": {
+                  "position": "bottom",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "left": {
+                  "position": "left",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                }
+              },
+              "items": [
+                {
+                  "group": "top",
+                  "id": "018a440c-fbe4-4611-b925-7097af2bc14e"
+                },
+                {
+                  "group": "right",
+                  "id": "e5210844-6c7d-4fd6-8ab6-dd9fb4ab6f79"
+                },
+                {
+                  "group": "bottom",
+                  "id": "49ce7420-2420-4bee-ae74-19484bbc8692"
+                },
+                {
+                  "group": "left",
+                  "id": "0f52f5df-14e9-43e3-a7c7-553ecbe990f6"
+                }
+              ]
+            },
+            "id": "dad23713-6da4-435d-b672-3b4052a6f5ce",
+            "data": {
+              "type": "tm.Store",
+              "name": "Database",
+              "description": "",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": true,
+              "isALog": false,
+              "isEncrypted": false,
+              "isSigned": false,
+              "storesCredentials": false,
+              "storesInventory": false,
+              "threats": [
+                {
+                  "status": "Open",
+                  "severity": "Medium",
+                  "title": "Customer Account Spoofing",
+                  "type": "Spoofing",
+                  "description": "An attacker could impersonate a legitimate customer to place fraudulent orders or access their order history.",
+                  "mitigation": "",
+                  "modelType": "STRIDE",
+                  "id": "11542657-809c-49fb-a67c-7ac76431de56",
+                  "score": "",
+                  "number": 54,
+                  "new": false
+                },
+                {
+                  "status": "Open",
+                  "severity": "Medium",
+                  "title": "Staff Account Spoofing",
+                  "type": "Spoofing",
+                  "description": "An attacker could impersonate staff to manipulate order statuses, access sales reports, or modify menu items and application configurations.",
+                  "mitigation": "",
+                  "modelType": "STRIDE",
+                  "id": "3aef1945-ba8f-4fd8-9e34-be080a58aa52",
+                  "score": "",
+                  "number": 55,
+                  "new": false
+                },
+                {
+                  "status": "Open",
+                  "severity": "Medium",
+                  "title": "Order Data Tampering",
+                  "type": "Tampering",
+                  "description": "An attacker could modify order details (e.g., items, quantities, prices, status) in transit or at rest.",
+                  "mitigation": "",
+                  "modelType": "STRIDE",
+                  "id": "f9921227-38dd-4a1e-abfb-26171c50b254",
+                  "score": "",
+                  "number": 56,
+                  "new": false
+                },
+                {
+                  "status": "Open",
+                  "severity": "Medium",
+                  "title": "Menu Data Tampering",
+                  "type": "Tampering",
+                  "description": "An attacker could alter menu item data (e.g., prices or descriptions) before it is stored in the database.",
+                  "mitigation": "",
+                  "modelType": "STRIDE",
+                  "id": "d358143d-6543-4379-818f-10e703eddc1e",
+                  "score": "",
+                  "number": 57,
+                  "new": false
+                },
+                {
+                  "status": "Open",
+                  "severity": "Medium",
+                  "title": "Sales Report Tampering",
+                  "type": "Tampering",
+                  "description": "Unauthorized individuals could alter sales data in the MongoDB Database, leading to falsified reports.",
+                  "mitigation": "",
+                  "modelType": "STRIDE",
+                  "id": "8105a1c5-e20e-49e2-b260-4bd57e9b222a",
+                  "score": "",
+                  "number": 58,
+                  "new": false
+                },
+                {
+                  "status": "Open",
+                  "severity": "Medium",
+                  "title": "Fraudulent Order Repudiation",
+                  "type": "Repudiation",
+                  "description": "A customer could deny placing an order if insufficient logging and non-repudiation controls are in place.",
+                  "mitigation": "",
+                  "modelType": "STRIDE",
+                  "id": "64a78f00-b40a-41d6-b713-d1aed48a8f41",
+                  "score": "",
+                  "number": 59,
+                  "new": false
+                },
+                {
+                  "status": "Open",
+                  "severity": "Medium",
+                  "title": "Staff Action Repudiation",
+                  "type": "Repudiation",
+                  "description": "Staff members (Barista, Manager, Administrator) could deny performing actions if audit logs are insufficient, not immutable, or can be tampered with.",
+                  "mitigation": "",
+                  "modelType": "STRIDE",
+                  "id": "92d5e7dc-c41f-48b8-ae4c-432b9946de6b",
+                  "score": "",
+                  "number": 60,
+                  "new": false
+                },
+                {
+                  "status": "Open",
+                  "severity": "High",
+                  "title": "Customer PII Disclosure",
+                  "type": "Information Disclosure",
+                  "description": "Unauthorized access to customer names, contact details, delivery addresses, and order history.",
+                  "mitigation": "",
+                  "modelType": "STRIDE",
+                  "id": "079b5c4f-1f19-4a94-9fbe-0b0a8ae910de",
+                  "score": "",
+                  "number": 61,
+                  "new": false
+                },
+                {
+                  "status": "Open",
+                  "severity": "High",
+                  "title": "Staff Credential Disclosure",
+                  "type": "Information Disclosure",
+                  "description": "Exposure of usernames, passwords, or session tokens for staff members due to insecure storage or unencrypted transmission.",
+                  "mitigation": "",
+                  "modelType": "STRIDE",
+                  "id": "3722e392-f092-498d-b1de-19d34e4cdbe5",
+                  "score": "",
+                  "number": 62,
+                  "new": false
+                },
+                {
+                  "status": "Open",
+                  "severity": "Medium",
+                  "title": "Sales Data Disclosure",
+                  "type": "Information Disclosure",
+                  "description": "Unauthorized access to sales reports or underlying aggregated sales data.",
+                  "mitigation": "",
+                  "modelType": "STRIDE",
+                  "id": "26161f55-56f2-41a3-8613-c5a8f209b440",
+                  "score": "",
+                  "number": 63,
+                  "new": false
+                },
+                {
+                  "status": "Open",
+                  "severity": "Low",
+                  "title": "MongoDB Database DoS",
+                  "type": "Denial of Service (DoS)",
+                  "description": "Malicious or poorly optimized queries could overload the database, making it unresponsive.",
+                  "mitigation": "",
+                  "modelType": "STRIDE",
+                  "id": "261a2a54-60a0-420b-be62-861edb41a2a5",
+                  "score": "",
+                  "number": 64,
+                  "new": false
+                }
+              ]
+            }
+          },
+          {
+            "shape": "trust-boundary-curve",
+            "width": 200,
+            "height": 100,
+            "zIndex": -1,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Boundary",
+              "name": "Client/Server",
+              "description": "",
+              "isTrustBoundary": true,
+              "hasOpenThreats": false,
+              "crossingFlows": [],
+              "containedElements": []
+            },
+            "labels": [
+              "Client/Server"
+            ],
+            "id": "3aebafe5-5784-4fc1-9bed-cbdaa2af40b8",
+            "source": {
+              "x": 110,
+              "y": 0
+            },
+            "target": {
+              "x": 110,
+              "y": 560
+            },
+            "vertices": []
+          },
+          {
+            "shape": "trust-boundary-curve",
+            "width": 200,
+            "height": 100,
+            "zIndex": -1,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Boundary",
+              "name": "Server/DB",
+              "description": "",
+              "isTrustBoundary": true,
+              "hasOpenThreats": false,
+              "crossingFlows": [],
+              "containedElements": []
+            },
+            "labels": [
+              "Server/DB"
+            ],
+            "id": "77a9d6f5-922b-4cac-a64b-9eb4bb602124",
+            "source": {
+              "x": -160,
+              "y": 560
+            },
+            "target": {
+              "x": 900,
+              "y": 560
+            },
+            "vertices": []
+          },
+          {
+            "shape": "flow",
+            "attrs": {
+              "line": {
+                "stroke": "#333333",
+                "targetMarker": {
+                  "name": "block"
+                },
+                "sourceMarker": {
+                  "name": ""
+                },
+                "strokeDasharray": null
+              }
+            },
+            "width": 200,
+            "height": 100,
+            "zIndex": 10,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Flow",
+              "name": "2.1 requests to view incoming orders",
+              "description": "",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "isBidirectional": false,
+              "isEncrypted": false,
+              "isPublicNetwork": false,
+              "protocol": "",
+              "threats": [],
+              "trustBoundaryIds": []
+            },
+            "labels": [
+              "2.1 requests to view incoming orders"
+            ],
+            "id": "4e16f4a0-9e19-44dd-a9d2-7be806780de5",
+            "source": {
+              "cell": "dd4eb707-82f2-455f-aeb2-06f0aa154799"
+            },
+            "target": {
+              "cell": "bce77c85-4571-4178-9e14-bd9324aa1513"
+            },
+            "vertices": [
+              {
+                "x": 360,
+                "y": 110
+              }
+            ]
+          },
+          {
+            "shape": "flow",
+            "attrs": {
+              "line": {
+                "stroke": "#333333",
+                "targetMarker": {
+                  "name": "block"
+                },
+                "sourceMarker": {
+                  "name": ""
+                },
+                "strokeDasharray": null
+              }
+            },
+            "width": 200,
+            "height": 100,
+            "zIndex": 10,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Flow",
+              "name": "2.2 relevant order data",
+              "description": "",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "isBidirectional": false,
+              "isEncrypted": false,
+              "isPublicNetwork": false,
+              "protocol": "",
+              "threats": [],
+              "trustBoundaryIds": []
+            },
+            "labels": [
+              "2.2 relevant order data"
+            ],
+            "id": "b6f890dd-9070-43af-899e-094f128ce59c",
+            "source": {
+              "cell": "bce77c85-4571-4178-9e14-bd9324aa1513"
+            },
+            "target": {
+              "cell": "dad23713-6da4-435d-b672-3b4052a6f5ce"
+            },
+            "vertices": [
+              {
+                "x": 450,
+                "y": 450
+              }
+            ]
+          },
+          {
+            "shape": "flow",
+            "attrs": {
+              "line": {
+                "stroke": "#333333",
+                "targetMarker": {
+                  "name": "block"
+                },
+                "sourceMarker": {
+                  "name": ""
+                },
+                "strokeDasharray": null
+              }
+            },
+            "width": 200,
+            "height": 100,
+            "zIndex": 10,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Flow",
+              "name": "2.3 pending order data",
+              "description": "",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "isBidirectional": false,
+              "isEncrypted": false,
+              "isPublicNetwork": false,
+              "protocol": "",
+              "threats": [],
+              "trustBoundaryIds": []
+            },
+            "labels": [
+              "2.3 pending order data"
+            ],
+            "id": "7f42c36c-22d4-4b7a-8494-143452747b68",
+            "source": {
+              "cell": "dad23713-6da4-435d-b672-3b4052a6f5ce"
+            },
+            "target": {
+              "cell": "bce77c85-4571-4178-9e14-bd9324aa1513"
+            },
+            "vertices": [
+              {
+                "x": 770,
+                "y": 450
+              }
+            ]
+          },
+          {
+            "shape": "flow",
+            "attrs": {
+              "line": {
+                "stroke": "#333333",
+                "targetMarker": {
+                  "name": "block"
+                },
+                "sourceMarker": {
+                  "name": ""
+                },
+                "strokeDasharray": null
+              }
+            },
+            "width": 200,
+            "height": 100,
+            "zIndex": 10,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Flow",
+              "name": "2.4 order list",
+              "description": "",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "isBidirectional": false,
+              "isEncrypted": false,
+              "isPublicNetwork": false,
+              "protocol": "",
+              "threats": [],
+              "trustBoundaryIds": []
+            },
+            "labels": [
+              "2.4 order list"
+            ],
+            "id": "156dc88c-8c60-4782-91e7-719ae6cb64e1",
+            "source": {
+              "cell": "bce77c85-4571-4178-9e14-bd9324aa1513"
+            },
+            "target": {
+              "cell": "dd4eb707-82f2-455f-aeb2-06f0aa154799"
+            },
+            "vertices": [
+              {
+                "x": 360,
+                "y": 370
+              }
+            ]
+          },
+          {
+            "shape": "flow",
+            "attrs": {
+              "line": {
+                "stroke": "#333333",
+                "targetMarker": {
+                  "name": "block"
+                },
+                "sourceMarker": {
+                  "name": ""
+                },
+                "strokeDasharray": null
+              }
+            },
+            "width": 200,
+            "height": 100,
+            "zIndex": 10,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Flow",
+              "name": "2.6 updated order status",
+              "description": "",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "isBidirectional": false,
+              "isEncrypted": false,
+              "isPublicNetwork": false,
+              "protocol": "",
+              "threats": [],
+              "trustBoundaryIds": []
+            },
+            "labels": [
+              "2.6 updated order status"
+            ],
+            "id": "56136b94-e116-4bbe-a333-3c5462830e11",
+            "source": {
+              "cell": "dd4eb707-82f2-455f-aeb2-06f0aa154799"
+            },
+            "target": {
+              "cell": "bce77c85-4571-4178-9e14-bd9324aa1513"
+            },
+            "vertices": [
+              {
+                "x": 360,
+                "y": 190
+              }
+            ]
+          },
+          {
+            "shape": "flow",
+            "attrs": {
+              "line": {
+                "stroke": "#333333",
+                "targetMarker": {
+                  "name": "block"
+                },
+                "sourceMarker": {
+                  "name": ""
+                },
+                "strokeDasharray": null
+              }
+            },
+            "width": 200,
+            "height": 100,
+            "zIndex": 10,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Flow",
+              "name": "2.7 updates the order record",
+              "description": "",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "isBidirectional": false,
+              "isEncrypted": false,
+              "isPublicNetwork": false,
+              "protocol": "",
+              "threats": [],
+              "trustBoundaryIds": []
+            },
+            "labels": [
+              "2.7 updates the order record"
+            ],
+            "id": "20621a31-adfb-4964-9128-13829d91a300",
+            "source": {
+              "cell": "bce77c85-4571-4178-9e14-bd9324aa1513"
+            },
+            "target": {
+              "cell": "dad23713-6da4-435d-b672-3b4052a6f5ce"
+            },
+            "vertices": []
+          }
+        ]
+      },
+      {
+        "version": "2.6.2",
+        "title": "Manager Accesses Basic Sales Reports",
+        "diagramType": "STRIDE",
+        "placeholder": "New STRIDE diagram description",
+        "thumbnail": "./public/content/images/thumbnail.stride.jpg",
+        "id": 2,
+        "cells": [
+          {
+            "position": {
+              "x": -160,
+              "y": 220
+            },
+            "size": {
+              "width": 150,
+              "height": 80
+            },
+            "attrs": {
+              "text": {
+                "text": "Frontend"
+              },
+              "body": {
+                "stroke": "red",
+                "strokeWidth": 2.5,
+                "strokeDasharray": null
+              }
+            },
+            "visible": true,
+            "shape": "actor",
+            "zIndex": 0,
+            "ports": {
+              "groups": {
+                "top": {
+                  "position": "top",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "right": {
+                  "position": "right",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "bottom": {
+                  "position": "bottom",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "left": {
+                  "position": "left",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                }
+              },
+              "items": [
+                {
+                  "group": "top",
+                  "id": "90e92463-1cd9-4bb5-be2d-259a53dfb435"
+                },
+                {
+                  "group": "right",
+                  "id": "1e8126c5-6aa7-4805-99c9-74ea297a43f0"
+                },
+                {
+                  "group": "bottom",
+                  "id": "2360ef44-344e-46db-a08b-94e96f057728"
+                },
+                {
+                  "group": "left",
+                  "id": "5ccef6e5-fc6b-48db-9ddc-390027e69b7b"
+                }
+              ]
+            },
+            "id": "eec059bf-4cd1-4447-9c26-1c51982a73e8",
+            "data": {
+              "type": "tm.Actor",
+              "name": "Frontend",
+              "description": "",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": true,
+              "providesAuthentication": false,
+              "threats": [
+                {
+                  "status": "Open",
+                  "severity": "Medium",
+                  "title": "Customer Account Spoofing",
+                  "type": "Spoofing",
+                  "description": "An attacker could impersonate a legitimate customer to place fraudulent orders or access their order history.",
+                  "mitigation": "",
+                  "modelType": "STRIDE",
+                  "id": "52bb2d00-7fcf-4247-b400-9b5f1fa61569",
+                  "score": "",
+                  "number": 65,
+                  "new": false
+                },
+                {
+                  "status": "Open",
+                  "severity": "Medium",
+                  "title": "Staff Account Spoofing",
+                  "type": "Spoofing",
+                  "description": "An attacker could impersonate staff to manipulate order statuses, access sales reports, or modify menu items and application configurations.",
+                  "mitigation": "",
+                  "modelType": "STRIDE",
+                  "id": "9ab92643-5569-4d30-a61e-79363bddaca6",
+                  "score": "",
+                  "number": 66,
+                  "new": false
+                },
+                {
+                  "status": "Open",
+                  "severity": "Medium",
+                  "title": "Web Application Server Spoofing",
+                  "type": "Spoofing",
+                  "description": "An attacker might set up a fraudulent web server to phish user credentials or intercept sensitive data.",
+                  "mitigation": "",
+                  "modelType": "STRIDE",
+                  "id": "af4a35b3-3b78-4819-83de-817335dcff1e",
+                  "score": "",
+                  "number": 67,
+                  "new": false
+                }
+              ]
+            }
+          },
+          {
+            "position": {
+              "x": 560,
+              "y": 210
+            },
+            "size": {
+              "width": 100,
+              "height": 100
+            },
+            "attrs": {
+              "text": {
+                "text": "Web Server Backend"
+              },
+              "body": {
+                "stroke": "red",
+                "strokeWidth": 2.5,
+                "strokeDasharray": null
+              }
+            },
+            "visible": true,
+            "shape": "process",
+            "zIndex": 0,
+            "ports": {
+              "groups": {
+                "top": {
+                  "position": "top",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "right": {
+                  "position": "right",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "bottom": {
+                  "position": "bottom",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "left": {
+                  "position": "left",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                }
+              },
+              "items": [
+                {
+                  "group": "top",
+                  "id": "38e9e0bb-faff-4bac-abd4-6622e5daa253"
+                },
+                {
+                  "group": "right",
+                  "id": "0c379390-3e73-4338-b08f-60f927a29f63"
+                },
+                {
+                  "group": "bottom",
+                  "id": "47c39a7d-55f4-42b1-92cf-0ecfc3f686c3"
+                },
+                {
+                  "group": "left",
+                  "id": "4bb9600a-5526-4912-8387-c6d0ebe4d27e"
+                }
+              ]
+            },
+            "id": "42346f6b-3267-4cb6-9090-8debbb6480f1",
+            "data": {
+              "type": "tm.Process",
+              "name": "Web Server Backend",
+              "description": "",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": true,
+              "handlesCardPayment": false,
+              "handlesGoodsOrServices": false,
+              "isWebApplication": false,
+              "privilegeLevel": "",
+              "threats": [
+                {
+                  "status": "Open",
+                  "severity": "Medium",
+                  "title": "Customer Account Spoofing",
+                  "type": "Spoofing",
+                  "description": "An attacker could impersonate a legitimate customer to place fraudulent orders or access their order history.",
+                  "mitigation": "",
+                  "modelType": "STRIDE",
+                  "id": "d5104f35-d184-471d-90b8-c281c17094f0",
+                  "score": "",
+                  "number": 68,
+                  "new": false
+                },
+                {
+                  "status": "Open",
+                  "severity": "Medium",
+                  "title": "Staff Account Spoofing",
+                  "type": "Spoofing",
+                  "description": "An attacker could impersonate staff to manipulate order statuses, access sales reports, or modify menu items and application configurations.",
+                  "mitigation": "",
+                  "modelType": "STRIDE",
+                  "id": "ee097d78-0404-4a63-8729-3fee18ecec47",
+                  "score": "",
+                  "number": 69,
+                  "new": false
+                },
+                {
+                  "status": "Open",
+                  "severity": "Medium",
+                  "title": "Web Application Server Spoofing",
+                  "type": "Spoofing",
+                  "description": "An attacker might set up a fraudulent web server to phish user credentials or intercept sensitive data.",
+                  "mitigation": "",
+                  "modelType": "STRIDE",
+                  "id": "cad4f1f9-0450-49ba-a773-90aacba71dc3",
+                  "score": "",
+                  "number": 70,
+                  "new": false
+                },
+                {
+                  "status": "Open",
+                  "severity": "Medium",
+                  "title": "Order Data Tampering",
+                  "type": "Tampering",
+                  "description": "An attacker could modify order details (e.g., items, quantities, prices, status) in transit or at rest.",
+                  "mitigation": "",
+                  "modelType": "STRIDE",
+                  "id": "848d69c9-5af0-4be0-95ae-75d04bd58b1f",
+                  "score": "",
+                  "number": 71,
+                  "new": false
+                },
+                {
+                  "status": "Open",
+                  "severity": "Medium",
+                  "title": "Menu Data Tampering",
+                  "type": "Tampering",
+                  "description": "An attacker could alter menu item data (e.g., prices or descriptions) before it is stored in the database.",
+                  "mitigation": "",
+                  "modelType": "STRIDE",
+                  "id": "b03df34b-1f02-46fc-88a5-f8f7f2b21529",
+                  "score": "",
+                  "number": 72,
+                  "new": false
+                },
+                {
+                  "status": "Open",
+                  "severity": "Medium",
+                  "title": "Sales Report Tampering",
+                  "type": "Tampering",
+                  "description": "Unauthorized individuals could alter sales data in the MongoDB Database, leading to falsified reports.",
+                  "mitigation": "",
+                  "modelType": "STRIDE",
+                  "id": "598575b1-8ea5-4fb5-b2e3-b2d6abe7097c",
+                  "score": "",
+                  "number": 73,
+                  "new": false
+                },
+                {
+                  "status": "Open",
+                  "severity": "Medium",
+                  "title": "Application Code/Configuration Tampering",
+                  "type": "Tampering",
+                  "description": "Malicious modification of the application’s source code, server configurations, or environment variables could introduce backdoors or disable security features.",
+                  "mitigation": "",
+                  "modelType": "STRIDE",
+                  "id": "00506939-2f3c-413b-ab68-a82f23f9d482",
+                  "score": "",
+                  "number": 74,
+                  "new": false
+                },
+                {
+                  "status": "Open",
+                  "severity": "Medium",
+                  "title": "Fraudulent Order Repudiation",
+                  "type": "Repudiation",
+                  "description": "A customer could deny placing an order if insufficient logging and non-repudiation controls are in place.",
+                  "mitigation": "",
+                  "modelType": "STRIDE",
+                  "id": "7100816f-28e4-41d4-b000-fee85498dd2a",
+                  "score": "",
+                  "number": 75,
+                  "new": false
+                },
+                {
+                  "status": "Open",
+                  "severity": "Medium",
+                  "title": "Staff Action Repudiation",
+                  "type": "Repudiation",
+                  "description": "Staff members (Barista, Manager, Administrator) could deny performing actions if audit logs are insufficient, not immutable, or can be tampered with.",
+                  "mitigation": "",
+                  "modelType": "STRIDE",
+                  "id": "f2a928fb-84b1-4487-acd3-7f3240ee620b",
+                  "score": "",
+                  "number": 76,
+                  "new": false
+                },
+                {
+                  "status": "Open",
+                  "severity": "High",
+                  "title": "Customer PII Disclosure",
+                  "type": "Information Disclosure",
+                  "description": "Unauthorized access to customer names, contact details, delivery addresses, and order history.",
+                  "mitigation": "",
+                  "modelType": "STRIDE",
+                  "id": "68c7c324-c97b-4beb-911a-362a603333dd",
+                  "score": "",
+                  "number": 77,
+                  "new": false
+                },
+                {
+                  "status": "Open",
+                  "severity": "High",
+                  "title": "Staff Credential Disclosure",
+                  "type": "Information Disclosure",
+                  "description": "Exposure of usernames, passwords, or session tokens for staff members due to insecure storage or unencrypted transmission.",
+                  "mitigation": "",
+                  "modelType": "STRIDE",
+                  "id": "10dc80a2-1c8d-44a9-b9ec-25d2222cc022",
+                  "score": "",
+                  "number": 78,
+                  "new": false
+                },
+                {
+                  "status": "Open",
+                  "severity": "Medium",
+                  "title": "Application Code and Configuration Disclosure",
+                  "type": "Information Disclosure",
+                  "description": "Exposure of source code, server configurations, environment variables, or API keys.",
+                  "mitigation": "",
+                  "modelType": "STRIDE",
+                  "id": "f78abd2e-1fec-47ce-bb80-1e2b9393b774",
+                  "score": "",
+                  "number": 79,
+                  "new": false
+                },
+                {
+                  "status": "Open",
+                  "severity": "Medium",
+                  "title": "Sales Data Disclosure",
+                  "type": "Information Disclosure",
+                  "description": "Unauthorized access to sales reports or underlying aggregated sales data.",
+                  "mitigation": "",
+                  "modelType": "STRIDE",
+                  "id": "ef28a4eb-9ebf-4619-ac57-9718ac073fe0",
+                  "score": "",
+                  "number": 80,
+                  "new": false
+                },
+                {
+                  "status": "Open",
+                  "severity": "Medium",
+                  "title": "Web Application Server DoS",
+                  "type": "Denial of Service (DoS)",
+                  "description": "An attacker could flood the Web Application Server with excessive requests, making it unavailable.",
+                  "mitigation": "",
+                  "modelType": "STRIDE",
+                  "id": "3dbb2c64-c27a-4b6d-9805-54a20bdbde04",
+                  "score": "",
+                  "number": 81,
+                  "new": false
+                },
+                {
+                  "status": "Open",
+                  "severity": "Low",
+                  "title": "MongoDB Database DoS",
+                  "type": "Denial of Service (DoS)",
+                  "description": "Malicious or poorly optimized queries could overload the database, making it unresponsive.",
+                  "mitigation": "",
+                  "modelType": "STRIDE",
+                  "id": "6aba658b-c14a-4c0d-8241-6f2d06208c8f",
+                  "score": "",
+                  "number": 82,
+                  "new": false
+                },
+                {
+                  "status": "Open",
+                  "severity": "High",
+                  "title": "Customer to Staff Privilege Escalation",
+                  "type": "Elevation of Privilege",
+                  "description": "A customer could exploit a vulnerability to gain unauthorized access to Barista, Manager, or Administrator functionalities.",
+                  "mitigation": "",
+                  "modelType": "STRIDE",
+                  "id": "3dcf7771-d08c-4aa3-8462-724f5b5c6325",
+                  "score": "",
+                  "number": 83,
+                  "new": false
+                },
+                {
+                  "status": "Open",
+                  "severity": "High",
+                  "title": "Barista/Manager to Administrator Privilege Escalation",
+                  "type": "Elevation of Privilege",
+                  "description": "A Barista or Manager could exploit a vulnerability to gain Administrator privileges.",
+                  "mitigation": "",
+                  "modelType": "STRIDE",
+                  "id": "fec37f89-a260-403e-91ab-c8b56774632b",
+                  "score": "",
+                  "number": 84,
+                  "new": false
+                },
+                {
+                  "status": "Open",
+                  "severity": "Medium",
+                  "title": "Horizontal Privilege Escalation",
+                  "type": "Elevation of Privilege",
+                  "description": "Gaining unauthorized access to another user’s account within the same privilege level.",
+                  "mitigation": "",
+                  "modelType": "STRIDE",
+                  "id": "3a22bcdf-cf02-4a07-aadf-e2d1bd02f5f5",
+                  "score": "",
+                  "number": 85,
+                  "new": false
+                }
+              ]
+            }
+          },
+          {
+            "position": {
+              "x": 535,
+              "y": 640
+            },
+            "size": {
+              "width": 150,
+              "height": 75
+            },
+            "attrs": {
+              "text": {
+                "text": "Database"
+              },
+              "topLine": {
+                "stroke": "red",
+                "strokeWidth": 2.5,
+                "strokeDasharray": null
+              },
+              "bottomLine": {
+                "stroke": "red",
+                "strokeWidth": 2.5,
+                "strokeDasharray": null
+              }
+            },
+            "visible": true,
+            "shape": "store",
+            "zIndex": 0,
+            "ports": {
+              "groups": {
+                "top": {
+                  "position": "top",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "right": {
+                  "position": "right",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "bottom": {
+                  "position": "bottom",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "left": {
+                  "position": "left",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                }
+              },
+              "items": [
+                {
+                  "group": "top",
+                  "id": "fa84aafb-2f78-4f8c-8fd2-b041648c4b65"
+                },
+                {
+                  "group": "right",
+                  "id": "c252955c-db08-4142-84a1-b269943affc4"
+                },
+                {
+                  "group": "bottom",
+                  "id": "634ce6b4-5829-435e-a3ac-8f94e031980f"
+                },
+                {
+                  "group": "left",
+                  "id": "e34dff8a-8f3a-447e-ace2-6b5fb1c3bb6d"
+                }
+              ]
+            },
+            "id": "2f454ffd-0f6d-4474-a3b2-c7dcacd260ea",
+            "data": {
+              "type": "tm.Store",
+              "name": "Database",
+              "description": "",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": true,
+              "isALog": false,
+              "isEncrypted": false,
+              "isSigned": false,
+              "storesCredentials": false,
+              "storesInventory": false,
+              "threats": [
+                {
+                  "status": "Open",
+                  "severity": "Medium",
+                  "title": "Customer Account Spoofing",
+                  "type": "Spoofing",
+                  "description": "An attacker could impersonate a legitimate customer to place fraudulent orders or access their order history.",
+                  "mitigation": "",
+                  "modelType": "STRIDE",
+                  "id": "326ed840-875e-490f-b733-3076414a358f",
+                  "score": "",
+                  "number": 86,
+                  "new": false
+                },
+                {
+                  "status": "Open",
+                  "severity": "Medium",
+                  "title": "Staff Account Spoofing",
+                  "type": "Spoofing",
+                  "description": "An attacker could impersonate staff to manipulate order statuses, access sales reports, or modify menu items and application configurations.",
+                  "mitigation": "",
+                  "modelType": "STRIDE",
+                  "id": "44ade19f-f4d2-4551-93ae-1e53cabff7b6",
+                  "score": "",
+                  "number": 87,
+                  "new": false
+                },
+                {
+                  "status": "Open",
+                  "severity": "Medium",
+                  "title": "Order Data Tampering",
+                  "type": "Tampering",
+                  "description": "An attacker could modify order details (e.g., items, quantities, prices, status) in transit or at rest.",
+                  "mitigation": "",
+                  "modelType": "STRIDE",
+                  "id": "38fdd75c-e767-47b0-b4f6-c190db92cc50",
+                  "score": "",
+                  "number": 88,
+                  "new": false
+                },
+                {
+                  "status": "Open",
+                  "severity": "Medium",
+                  "title": "Menu Data Tampering",
+                  "type": "Tampering",
+                  "description": "An attacker could alter menu item data (e.g., prices or descriptions) before it is stored in the database.",
+                  "mitigation": "",
+                  "modelType": "STRIDE",
+                  "id": "e3bc249c-7ffe-4130-8b41-f4a298f5390b",
+                  "score": "",
+                  "number": 89,
+                  "new": false
+                },
+                {
+                  "status": "Open",
+                  "severity": "Medium",
+                  "title": "Sales Report Tampering",
+                  "type": "Tampering",
+                  "description": "Unauthorized individuals could alter sales data in the MongoDB Database, leading to falsified reports.",
+                  "mitigation": "",
+                  "modelType": "STRIDE",
+                  "id": "b0a90f4d-56ef-4d17-9634-2b41a083f3e7",
+                  "score": "",
+                  "number": 90,
+                  "new": false
+                },
+                {
+                  "status": "Open",
+                  "severity": "Medium",
+                  "title": "Fraudulent Order Repudiation",
+                  "type": "Repudiation",
+                  "description": "A customer could deny placing an order if insufficient logging and non-repudiation controls are in place.",
+                  "mitigation": "",
+                  "modelType": "STRIDE",
+                  "id": "9f4373b0-625c-40d8-a1c0-fe3a78f415f0",
+                  "score": "",
+                  "number": 91,
+                  "new": false
+                },
+                {
+                  "status": "Open",
+                  "severity": "Medium",
+                  "title": "Staff Action Repudiation",
+                  "type": "Repudiation",
+                  "description": "Staff members (Barista, Manager, Administrator) could deny performing actions if audit logs are insufficient, not immutable, or can be tampered with.",
+                  "mitigation": "",
+                  "modelType": "STRIDE",
+                  "id": "9a53f579-3a48-441d-aa2d-f489c6dbb0c5",
+                  "score": "",
+                  "number": 92,
+                  "new": false
+                },
+                {
+                  "status": "Open",
+                  "severity": "High",
+                  "title": "Customer PII Disclosure",
+                  "type": "Information Disclosure",
+                  "description": "Unauthorized access to customer names, contact details, delivery addresses, and order history.",
+                  "mitigation": "",
+                  "modelType": "STRIDE",
+                  "id": "e57ae2e0-25cb-40ba-9cc1-6cedeccbbb19",
+                  "score": "",
+                  "number": 93,
+                  "new": false
+                },
+                {
+                  "status": "Open",
+                  "severity": "High",
+                  "title": "Staff Credential Disclosure",
+                  "type": "Information Disclosure",
+                  "description": "Exposure of usernames, passwords, or session tokens for staff members due to insecure storage or unencrypted transmission.",
+                  "mitigation": "",
+                  "modelType": "STRIDE",
+                  "id": "11d03c49-a078-4942-a7fe-3e1d9331cff1",
+                  "score": "",
+                  "number": 94,
+                  "new": false
+                },
+                {
+                  "status": "Open",
+                  "severity": "Medium",
+                  "title": "Sales Data Disclosure",
+                  "type": "Information Disclosure",
+                  "description": "Unauthorized access to sales reports or underlying aggregated sales data.",
+                  "mitigation": "",
+                  "modelType": "STRIDE",
+                  "id": "db42ad6d-99d6-4425-8149-a58dac4d049a",
+                  "score": "",
+                  "number": 95,
+                  "new": false
+                },
+                {
+                  "status": "Open",
+                  "severity": "Low",
+                  "title": "MongoDB Database DoS",
+                  "type": "Denial of Service (DoS)",
+                  "description": "Malicious or poorly optimized queries could overload the database, making it unresponsive.",
+                  "mitigation": "",
+                  "modelType": "STRIDE",
+                  "id": "b2bc92c8-95c2-431b-992d-c5427de6aef6",
+                  "score": "",
+                  "number": 96,
+                  "new": false
+                }
+              ]
+            }
+          },
+          {
+            "shape": "trust-boundary-curve",
+            "width": 200,
+            "height": 100,
+            "zIndex": -1,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Boundary",
+              "name": "Client/Server",
+              "description": "",
+              "isTrustBoundary": true,
+              "hasOpenThreats": false,
+              "crossingFlows": [],
+              "containedElements": []
+            },
+            "labels": [
+              "Client/Server"
+            ],
+            "id": "b252ea2b-2548-4b25-814a-f65319c2d17e",
+            "source": {
+              "x": 110,
+              "y": 0
+            },
+            "target": {
+              "x": 110,
+              "y": 560
+            },
+            "vertices": []
+          },
+          {
+            "shape": "trust-boundary-curve",
+            "width": 200,
+            "height": 100,
+            "zIndex": -1,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Boundary",
+              "name": "Server/DB",
+              "description": "",
+              "isTrustBoundary": true,
+              "hasOpenThreats": false,
+              "crossingFlows": [],
+              "containedElements": []
+            },
+            "labels": [
+              "Server/DB"
+            ],
+            "id": "b24dd91f-bcdc-4ad3-b516-8cf6c63c1529",
+            "source": {
+              "x": -160,
+              "y": 560
+            },
+            "target": {
+              "x": 900,
+              "y": 560
+            },
+            "vertices": []
+          },
+          {
+            "shape": "flow",
+            "attrs": {
+              "line": {
+                "stroke": "#333333",
+                "targetMarker": {
+                  "name": "block"
+                },
+                "sourceMarker": {
+                  "name": ""
+                },
+                "strokeDasharray": null
+              }
+            },
+            "width": 200,
+            "height": 100,
+            "zIndex": 10,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Flow",
+              "name": "3.1 requests to view basic sales reports",
+              "description": "",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "isBidirectional": false,
+              "isEncrypted": false,
+              "isPublicNetwork": false,
+              "protocol": "",
+              "threats": [],
+              "trustBoundaryIds": []
+            },
+            "labels": [
+              "3.1 requests to view basic sales reports"
+            ],
+            "id": "f9a1b798-9b16-4442-8faa-d50de1ed52a9",
+            "source": {
+              "cell": "eec059bf-4cd1-4447-9c26-1c51982a73e8"
+            },
+            "target": {
+              "cell": "42346f6b-3267-4cb6-9090-8debbb6480f1"
+            },
+            "vertices": [
+              {
+                "x": 360,
+                "y": 150
+              }
+            ]
+          },
+          {
+            "shape": "flow",
+            "attrs": {
+              "line": {
+                "stroke": "#333333",
+                "targetMarker": {
+                  "name": "block"
+                },
+                "sourceMarker": {
+                  "name": ""
+                },
+                "strokeDasharray": null
+              }
+            },
+            "width": 200,
+            "height": 100,
+            "zIndex": 10,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Flow",
+              "name": "3.2 aggregated sales data",
+              "description": "",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "isBidirectional": false,
+              "isEncrypted": false,
+              "isPublicNetwork": false,
+              "protocol": "",
+              "threats": [],
+              "trustBoundaryIds": []
+            },
+            "labels": [
+              "3.2 aggregated sales data"
+            ],
+            "id": "7a7beb6a-1036-4572-b804-616111530449",
+            "source": {
+              "cell": "42346f6b-3267-4cb6-9090-8debbb6480f1"
+            },
+            "target": {
+              "cell": "2f454ffd-0f6d-4474-a3b2-c7dcacd260ea"
+            },
+            "vertices": [
+              {
+                "x": 450,
+                "y": 450
+              }
+            ]
+          },
+          {
+            "shape": "flow",
+            "attrs": {
+              "line": {
+                "stroke": "#333333",
+                "targetMarker": {
+                  "name": "block"
+                },
+                "sourceMarker": {
+                  "name": ""
+                },
+                "strokeDasharray": null
+              }
+            },
+            "width": 200,
+            "height": 100,
+            "zIndex": 10,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Flow",
+              "name": "3.3 requested sales data",
+              "description": "",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "isBidirectional": false,
+              "isEncrypted": false,
+              "isPublicNetwork": false,
+              "protocol": "",
+              "threats": [],
+              "trustBoundaryIds": []
+            },
+            "labels": [
+              "3.3 requested sales data"
+            ],
+            "id": "358423ff-7c62-44fc-a930-4056d417a63a",
+            "source": {
+              "cell": "2f454ffd-0f6d-4474-a3b2-c7dcacd260ea"
+            },
+            "target": {
+              "cell": "42346f6b-3267-4cb6-9090-8debbb6480f1"
+            },
+            "vertices": [
+              {
+                "x": 770,
+                "y": 450
+              }
+            ]
+          },
+          {
+            "shape": "flow",
+            "attrs": {
+              "line": {
+                "stroke": "#333333",
+                "targetMarker": {
+                  "name": "block"
+                },
+                "sourceMarker": {
+                  "name": ""
+                },
+                "strokeDasharray": null
+              }
+            },
+            "width": 200,
+            "height": 100,
+            "zIndex": 10,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Flow",
+              "name": "3.4 sales data",
+              "description": "",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "isBidirectional": false,
+              "isEncrypted": false,
+              "isPublicNetwork": false,
+              "protocol": "",
+              "threats": [],
+              "trustBoundaryIds": []
+            },
+            "labels": [
+              "3.4 sales data"
+            ],
+            "id": "ffd219eb-89b1-40ee-af4c-7a6ebb8435fa",
+            "source": {
+              "cell": "42346f6b-3267-4cb6-9090-8debbb6480f1"
+            },
+            "target": {
+              "cell": "eec059bf-4cd1-4447-9c26-1c51982a73e8"
+            },
+            "vertices": [
+              {
+                "x": 360,
+                "y": 380
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "version": "2.6.2",
+        "title": "Administrator Adds New Menu Item",
+        "diagramType": "STRIDE",
+        "placeholder": "New STRIDE diagram description",
+        "thumbnail": "./public/content/images/thumbnail.stride.jpg",
+        "id": 3,
+        "cells": [
+          {
+            "position": {
+              "x": -160,
+              "y": 220
+            },
+            "size": {
+              "width": 150,
+              "height": 80
+            },
+            "attrs": {
+              "text": {
+                "text": "Frontend"
+              },
+              "body": {
+                "stroke": "red",
+                "strokeWidth": 2.5,
+                "strokeDasharray": null
+              }
+            },
+            "visible": true,
+            "shape": "actor",
+            "zIndex": 0,
+            "ports": {
+              "groups": {
+                "top": {
+                  "position": "top",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "right": {
+                  "position": "right",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "bottom": {
+                  "position": "bottom",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "left": {
+                  "position": "left",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                }
+              },
+              "items": [
+                {
+                  "group": "top",
+                  "id": "40d75666-ca8a-4749-bdfa-7a9885b30a88"
+                },
+                {
+                  "group": "right",
+                  "id": "dcaab205-ef14-4633-baeb-7c4487ca6072"
+                },
+                {
+                  "group": "bottom",
+                  "id": "26c54bab-9a9e-4b94-a1f5-5d88d2eb4c3b"
+                },
+                {
+                  "group": "left",
+                  "id": "ecc4a72b-1ca7-492e-8ce1-a84a9298173b"
+                }
+              ]
+            },
+            "id": "bd6feb78-cf90-4746-a207-1707ef444f8b",
+            "data": {
+              "type": "tm.Actor",
+              "name": "Frontend",
+              "description": "",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": true,
+              "providesAuthentication": false,
+              "threats": [
+                {
+                  "status": "Open",
+                  "severity": "Medium",
+                  "title": "Customer Account Spoofing",
+                  "type": "Spoofing",
+                  "description": "An attacker could impersonate a legitimate customer to place fraudulent orders or access their order history.",
+                  "mitigation": "",
+                  "modelType": "STRIDE",
+                  "id": "99561d23-ff84-40f7-b0eb-61f384b2350d",
+                  "score": "",
+                  "number": 97,
+                  "new": false
+                },
+                {
+                  "status": "Open",
+                  "severity": "Medium",
+                  "title": "Staff Account Spoofing",
+                  "type": "Spoofing",
+                  "description": "An attacker could impersonate staff to manipulate order statuses, access sales reports, or modify menu items and application configurations.",
+                  "mitigation": "",
+                  "modelType": "STRIDE",
+                  "id": "a9d5ed48-6e3d-402b-a9e2-3818789082dd",
+                  "score": "",
+                  "number": 98,
+                  "new": false
+                },
+                {
+                  "status": "Open",
+                  "severity": "Medium",
+                  "title": "Web Application Server Spoofing",
+                  "type": "Spoofing",
+                  "description": "An attacker might set up a fraudulent web server to phish user credentials or intercept sensitive data.",
+                  "mitigation": "",
+                  "modelType": "STRIDE",
+                  "id": "1a71ddec-6bd4-4eb7-93f8-77176f09c081",
+                  "score": "",
+                  "number": 99,
+                  "new": false
+                }
+              ]
+            }
+          },
+          {
+            "position": {
+              "x": 560,
+              "y": 210
+            },
+            "size": {
+              "width": 100,
+              "height": 100
+            },
+            "attrs": {
+              "text": {
+                "text": "Web Server Backend"
+              },
+              "body": {
+                "stroke": "red",
+                "strokeWidth": 2.5,
+                "strokeDasharray": null
+              }
+            },
+            "visible": true,
+            "shape": "process",
+            "zIndex": 0,
+            "ports": {
+              "groups": {
+                "top": {
+                  "position": "top",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "right": {
+                  "position": "right",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "bottom": {
+                  "position": "bottom",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "left": {
+                  "position": "left",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                }
+              },
+              "items": [
+                {
+                  "group": "top",
+                  "id": "16da6a22-b42c-4c52-84ce-bee7c2342259"
+                },
+                {
+                  "group": "right",
+                  "id": "ed3c2824-0df8-439f-95e5-089079528c5a"
+                },
+                {
+                  "group": "bottom",
+                  "id": "f70c868d-7d2e-4542-891d-049f9cac9e6d"
+                },
+                {
+                  "group": "left",
+                  "id": "8fd8e345-4809-4586-937f-e4ddd6fb1923"
+                }
+              ]
+            },
+            "id": "a7c683df-e17d-4974-b0de-e368e8753afa",
+            "data": {
+              "type": "tm.Process",
+              "name": "Web Server Backend",
+              "description": "",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": true,
+              "handlesCardPayment": false,
+              "handlesGoodsOrServices": false,
+              "isWebApplication": false,
+              "privilegeLevel": "",
+              "threats": [
+                {
+                  "status": "Open",
+                  "severity": "Medium",
+                  "title": "Customer Account Spoofing",
+                  "type": "Spoofing",
+                  "description": "An attacker could impersonate a legitimate customer to place fraudulent orders or access their order history.",
+                  "mitigation": "",
+                  "modelType": "STRIDE",
+                  "id": "3e2763b5-7785-4961-ba6a-f8dfb7d81735",
+                  "score": "",
+                  "number": 100,
+                  "new": false
+                },
+                {
+                  "status": "Open",
+                  "severity": "Medium",
+                  "title": "Staff Account Spoofing",
+                  "type": "Spoofing",
+                  "description": "An attacker could impersonate staff to manipulate order statuses, access sales reports, or modify menu items and application configurations.",
+                  "mitigation": "",
+                  "modelType": "STRIDE",
+                  "id": "23160cf6-9634-417c-8229-4070510b8756",
+                  "score": "",
+                  "number": 101,
+                  "new": false
+                },
+                {
+                  "status": "Open",
+                  "severity": "Medium",
+                  "title": "Web Application Server Spoofing",
+                  "type": "Spoofing",
+                  "description": "An attacker might set up a fraudulent web server to phish user credentials or intercept sensitive data.",
+                  "mitigation": "",
+                  "modelType": "STRIDE",
+                  "id": "7ba1f814-f647-4f20-a6a9-e203f326548d",
+                  "score": "",
+                  "number": 102,
+                  "new": false
+                },
+                {
+                  "status": "Open",
+                  "severity": "Medium",
+                  "title": "Order Data Tampering",
+                  "type": "Tampering",
+                  "description": "An attacker could modify order details (e.g., items, quantities, prices, status) in transit or at rest.",
+                  "mitigation": "",
+                  "modelType": "STRIDE",
+                  "id": "755c328a-4009-4225-b849-f5755cd0d3f4",
+                  "score": "",
+                  "number": 103,
+                  "new": false
+                },
+                {
+                  "status": "Open",
+                  "severity": "Medium",
+                  "title": "Menu Data Tampering",
+                  "type": "Tampering",
+                  "description": "An attacker could alter menu item data (e.g., prices or descriptions) before it is stored in the database.",
+                  "mitigation": "",
+                  "modelType": "STRIDE",
+                  "id": "39e40c77-01b1-481a-83fe-eb2a4ac25290",
+                  "score": "",
+                  "number": 104,
+                  "new": false
+                },
+                {
+                  "status": "Open",
+                  "severity": "Medium",
+                  "title": "Sales Report Tampering",
+                  "type": "Tampering",
+                  "description": "Unauthorized individuals could alter sales data in the MongoDB Database, leading to falsified reports.",
+                  "mitigation": "",
+                  "modelType": "STRIDE",
+                  "id": "623730e1-64aa-4e90-b00e-4f78e6db4ab8",
+                  "score": "",
+                  "number": 105,
+                  "new": false
+                },
+                {
+                  "status": "Open",
+                  "severity": "Medium",
+                  "title": "Application Code/Configuration Tampering",
+                  "type": "Tampering",
+                  "description": "Malicious modification of the application’s source code, server configurations, or environment variables could introduce backdoors or disable security features.",
+                  "mitigation": "",
+                  "modelType": "STRIDE",
+                  "id": "d85f290e-220d-40d7-ba2d-6e18fa51abaf",
+                  "score": "",
+                  "number": 106,
+                  "new": false
+                },
+                {
+                  "status": "Open",
+                  "severity": "Medium",
+                  "title": "Fraudulent Order Repudiation",
+                  "type": "Repudiation",
+                  "description": "A customer could deny placing an order if insufficient logging and non-repudiation controls are in place.",
+                  "mitigation": "",
+                  "modelType": "STRIDE",
+                  "id": "91ad4841-5b8f-44e2-9ce0-81f9d5922862",
+                  "score": "",
+                  "number": 107,
+                  "new": false
+                },
+                {
+                  "status": "Open",
+                  "severity": "Medium",
+                  "title": "Staff Action Repudiation",
+                  "type": "Repudiation",
+                  "description": "Staff members (Barista, Manager, Administrator) could deny performing actions if audit logs are insufficient, not immutable, or can be tampered with.",
+                  "mitigation": "",
+                  "modelType": "STRIDE",
+                  "id": "79b73476-7f39-4e97-b4d5-35a7dc23cf68",
+                  "score": "",
+                  "number": 108,
+                  "new": false
+                },
+                {
+                  "status": "Open",
+                  "severity": "High",
+                  "title": "Customer PII Disclosure",
+                  "type": "Information Disclosure",
+                  "description": "Unauthorized access to customer names, contact details, delivery addresses, and order history.",
+                  "mitigation": "",
+                  "modelType": "STRIDE",
+                  "id": "2df25b35-852f-40d5-a3d0-478dd34dab74",
+                  "score": "",
+                  "number": 109,
+                  "new": false
+                },
+                {
+                  "status": "Open",
+                  "severity": "High",
+                  "title": "Staff Credential Disclosure",
+                  "type": "Information Disclosure",
+                  "description": "Exposure of usernames, passwords, or session tokens for staff members due to insecure storage or unencrypted transmission.",
+                  "mitigation": "",
+                  "modelType": "STRIDE",
+                  "id": "3f4ba85a-9d64-4b97-bad0-e4ba373530b9",
+                  "score": "",
+                  "number": 110,
+                  "new": false
+                },
+                {
+                  "status": "Open",
+                  "severity": "Medium",
+                  "title": "Application Code and Configuration Disclosure",
+                  "type": "Information Disclosure",
+                  "description": "Exposure of source code, server configurations, environment variables, or API keys.",
+                  "mitigation": "",
+                  "modelType": "STRIDE",
+                  "id": "316a740d-195c-4e30-b244-092e20b31db6",
+                  "score": "",
+                  "number": 111,
+                  "new": false
+                },
+                {
+                  "status": "Open",
+                  "severity": "Medium",
+                  "title": "Sales Data Disclosure",
+                  "type": "Information Disclosure",
+                  "description": "Unauthorized access to sales reports or underlying aggregated sales data.",
+                  "mitigation": "",
+                  "modelType": "STRIDE",
+                  "id": "a22512d8-ee42-4a9e-bd84-badfdb7f5e86",
+                  "score": "",
+                  "number": 112,
+                  "new": false
+                },
+                {
+                  "status": "Open",
+                  "severity": "Medium",
+                  "title": "Web Application Server DoS",
+                  "type": "Denial of Service (DoS)",
+                  "description": "An attacker could flood the Web Application Server with excessive requests, making it unavailable.",
+                  "mitigation": "",
+                  "modelType": "STRIDE",
+                  "id": "9c988337-6f31-47c9-a73d-a94eb0c000e8",
+                  "score": "",
+                  "number": 113,
+                  "new": false
+                },
+                {
+                  "status": "Open",
+                  "severity": "Low",
+                  "title": "MongoDB Database DoS",
+                  "type": "Denial of Service (DoS)",
+                  "description": "Malicious or poorly optimized queries could overload the database, making it unresponsive.",
+                  "mitigation": "",
+                  "modelType": "STRIDE",
+                  "id": "58e132ed-a966-4722-9ef2-767009d72404",
+                  "score": "",
+                  "number": 114,
+                  "new": false
+                },
+                {
+                  "status": "Open",
+                  "severity": "High",
+                  "title": "Customer to Staff Privilege Escalation",
+                  "type": "Elevation of Privilege",
+                  "description": "A customer could exploit a vulnerability to gain unauthorized access to Barista, Manager, or Administrator functionalities.",
+                  "mitigation": "",
+                  "modelType": "STRIDE",
+                  "id": "61847e1c-6865-4ef7-bf3b-bfb69d64b9e6",
+                  "score": "",
+                  "number": 115,
+                  "new": false
+                },
+                {
+                  "status": "Open",
+                  "severity": "High",
+                  "title": "Barista/Manager to Administrator Privilege Escalation",
+                  "type": "Elevation of Privilege",
+                  "description": "A Barista or Manager could exploit a vulnerability to gain Administrator privileges.",
+                  "mitigation": "",
+                  "modelType": "STRIDE",
+                  "id": "67b8f026-e369-41a2-989c-751050be2d5b",
+                  "score": "",
+                  "number": 116,
+                  "new": false
+                },
+                {
+                  "status": "Open",
+                  "severity": "Medium",
+                  "title": "Horizontal Privilege Escalation",
+                  "type": "Elevation of Privilege",
+                  "description": "Gaining unauthorized access to another user’s account within the same privilege level.",
+                  "mitigation": "",
+                  "modelType": "STRIDE",
+                  "id": "57522b55-b1d7-4992-bec5-16d7b2b734ca",
+                  "score": "",
+                  "number": 117,
+                  "new": false
+                }
+              ]
+            }
+          },
+          {
+            "position": {
+              "x": 535,
+              "y": 640
+            },
+            "size": {
+              "width": 150,
+              "height": 75
+            },
+            "attrs": {
+              "text": {
+                "text": "Database"
+              },
+              "topLine": {
+                "stroke": "red",
+                "strokeWidth": 2.5,
+                "strokeDasharray": null
+              },
+              "bottomLine": {
+                "stroke": "red",
+                "strokeWidth": 2.5,
+                "strokeDasharray": null
+              }
+            },
+            "visible": true,
+            "shape": "store",
+            "zIndex": 0,
+            "ports": {
+              "groups": {
+                "top": {
+                  "position": "top",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "right": {
+                  "position": "right",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "bottom": {
+                  "position": "bottom",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "left": {
+                  "position": "left",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                }
+              },
+              "items": [
+                {
+                  "group": "top",
+                  "id": "a1afdc83-c3ab-43fe-aee9-dd4e133200f3"
+                },
+                {
+                  "group": "right",
+                  "id": "51a184f1-678d-4b02-bc59-5ccaee799072"
+                },
+                {
+                  "group": "bottom",
+                  "id": "aa21d099-54e6-4296-abd8-307c7a392c7e"
+                },
+                {
+                  "group": "left",
+                  "id": "4924dd66-de05-4279-86ae-1afc7a60ff9b"
+                }
+              ]
+            },
+            "id": "fda1b61e-382f-427d-8e87-a50e5b4b6815",
+            "data": {
+              "type": "tm.Store",
+              "name": "Database",
+              "description": "",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": true,
+              "isALog": false,
+              "isEncrypted": false,
+              "isSigned": false,
+              "storesCredentials": false,
+              "storesInventory": false,
+              "threats": [
+                {
+                  "status": "Open",
+                  "severity": "Medium",
+                  "title": "Customer Account Spoofing",
+                  "type": "Spoofing",
+                  "description": "An attacker could impersonate a legitimate customer to place fraudulent orders or access their order history.",
+                  "mitigation": "",
+                  "modelType": "STRIDE",
+                  "id": "43f3ef27-9f71-4ddd-888c-eebd5b2a9456",
+                  "score": "",
+                  "number": 118,
+                  "new": false
+                },
+                {
+                  "status": "Open",
+                  "severity": "Medium",
+                  "title": "Staff Account Spoofing",
+                  "type": "Spoofing",
+                  "description": "An attacker could impersonate staff to manipulate order statuses, access sales reports, or modify menu items and application configurations.",
+                  "mitigation": "",
+                  "modelType": "STRIDE",
+                  "id": "81b5d015-8e95-482f-94ab-6c08a893f8e1",
+                  "score": "",
+                  "number": 119,
+                  "new": false
+                },
+                {
+                  "status": "Open",
+                  "severity": "Medium",
+                  "title": "Order Data Tampering",
+                  "type": "Tampering",
+                  "description": "An attacker could modify order details (e.g., items, quantities, prices, status) in transit or at rest.",
+                  "mitigation": "",
+                  "modelType": "STRIDE",
+                  "id": "8c976b43-cd6a-4573-b9e0-30627ac937c7",
+                  "score": "",
+                  "number": 120,
+                  "new": false
+                },
+                {
+                  "status": "Open",
+                  "severity": "Medium",
+                  "title": "Menu Data Tampering",
+                  "type": "Tampering",
+                  "description": "An attacker could alter menu item data (e.g., prices or descriptions) before it is stored in the database.",
+                  "mitigation": "",
+                  "modelType": "STRIDE",
+                  "id": "21ef077e-9680-4c96-a403-dee4dce6a6d1",
+                  "score": "",
+                  "number": 121,
+                  "new": false
+                },
+                {
+                  "status": "Open",
+                  "severity": "Medium",
+                  "title": "Sales Report Tampering",
+                  "type": "Tampering",
+                  "description": "Unauthorized individuals could alter sales data in the MongoDB Database, leading to falsified reports.",
+                  "mitigation": "",
+                  "modelType": "STRIDE",
+                  "id": "dad669fe-4f3d-4579-bfd5-5b9378b336c3",
+                  "score": "",
+                  "number": 122,
+                  "new": false
+                },
+                {
+                  "status": "Open",
+                  "severity": "Medium",
+                  "title": "Fraudulent Order Repudiation",
+                  "type": "Repudiation",
+                  "description": "A customer could deny placing an order if insufficient logging and non-repudiation controls are in place.",
+                  "mitigation": "",
+                  "modelType": "STRIDE",
+                  "id": "717d5f2d-a5c6-4abd-9236-1bd2b21dffd3",
+                  "score": "",
+                  "number": 123,
+                  "new": false
+                },
+                {
+                  "status": "Open",
+                  "severity": "Medium",
+                  "title": "Staff Action Repudiation",
+                  "type": "Repudiation",
+                  "description": "Staff members (Barista, Manager, Administrator) could deny performing actions if audit logs are insufficient, not immutable, or can be tampered with.",
+                  "mitigation": "",
+                  "modelType": "STRIDE",
+                  "id": "460a94a4-a8ff-4c65-90d9-280631287f2c",
+                  "score": "",
+                  "number": 124,
+                  "new": false
+                },
+                {
+                  "status": "Open",
+                  "severity": "High",
+                  "title": "Customer PII Disclosure",
+                  "type": "Information Disclosure",
+                  "description": "Unauthorized access to customer names, contact details, delivery addresses, and order history.",
+                  "mitigation": "",
+                  "modelType": "STRIDE",
+                  "id": "9d6f5646-3853-4a23-9ef5-9ff254b06030",
+                  "score": "",
+                  "number": 125,
+                  "new": false
+                },
+                {
+                  "status": "Open",
+                  "severity": "High",
+                  "title": "Staff Credential Disclosure",
+                  "type": "Information Disclosure",
+                  "description": "Exposure of usernames, passwords, or session tokens for staff members due to insecure storage or unencrypted transmission.",
+                  "mitigation": "",
+                  "modelType": "STRIDE",
+                  "id": "57883574-fc0a-425b-a258-7d4f983aabf7",
+                  "score": "",
+                  "number": 126,
+                  "new": false
+                },
+                {
+                  "status": "Open",
+                  "severity": "Medium",
+                  "title": "Sales Data Disclosure",
+                  "type": "Information Disclosure",
+                  "description": "Unauthorized access to sales reports or underlying aggregated sales data.",
+                  "mitigation": "",
+                  "modelType": "STRIDE",
+                  "id": "47e471ca-1df3-44a9-bf83-7c80edd16d6a",
+                  "score": "",
+                  "number": 127,
+                  "new": false
+                },
+                {
+                  "status": "Open",
+                  "severity": "Low",
+                  "title": "MongoDB Database DoS",
+                  "type": "Denial of Service (DoS)",
+                  "description": "Malicious or poorly optimized queries could overload the database, making it unresponsive.",
+                  "mitigation": "",
+                  "modelType": "STRIDE",
+                  "id": "827a8858-79f4-4c76-9af0-8ab9260ff3ab",
+                  "score": "",
+                  "number": 128,
+                  "new": false
+                }
+              ]
+            }
+          },
+          {
+            "shape": "trust-boundary-curve",
+            "width": 200,
+            "height": 100,
+            "zIndex": -1,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Boundary",
+              "name": "Client/Server",
+              "description": "",
+              "isTrustBoundary": true,
+              "hasOpenThreats": false,
+              "crossingFlows": [],
+              "containedElements": []
+            },
+            "labels": [
+              "Client/Server"
+            ],
+            "id": "04a1b78c-d9c5-487b-9b96-f33ec9d2f81e",
+            "source": {
+              "x": 110,
+              "y": 0
+            },
+            "target": {
+              "x": 110,
+              "y": 560
+            },
+            "vertices": []
+          },
+          {
+            "shape": "trust-boundary-curve",
+            "width": 200,
+            "height": 100,
+            "zIndex": -1,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Boundary",
+              "name": "Server/DB",
+              "description": "",
+              "isTrustBoundary": true,
+              "hasOpenThreats": false,
+              "crossingFlows": [],
+              "containedElements": []
+            },
+            "labels": [
+              "Server/DB"
+            ],
+            "id": "b0199805-8a0c-4a0d-8377-2caf7aedd241",
+            "source": {
+              "x": -160,
+              "y": 560
+            },
+            "target": {
+              "x": 900,
+              "y": 560
+            },
+            "vertices": []
+          },
+          {
+            "shape": "flow",
+            "attrs": {
+              "line": {
+                "stroke": "#333333",
+                "targetMarker": {
+                  "name": "block"
+                },
+                "sourceMarker": {
+                  "name": ""
+                },
+                "strokeDasharray": null
+              }
+            },
+            "width": 200,
+            "height": 100,
+            "zIndex": 10,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Flow",
+              "name": "4.1 logs into the staff interface",
+              "description": "",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "isBidirectional": false,
+              "isEncrypted": false,
+              "isPublicNetwork": false,
+              "protocol": "",
+              "threats": [],
+              "trustBoundaryIds": []
+            },
+            "labels": [
+              "4.1 logs into the staff interface"
+            ],
+            "id": "db76dd19-ef0b-4a91-988f-7c9417c5f8a4",
+            "source": {
+              "cell": "bd6feb78-cf90-4746-a207-1707ef444f8b"
+            },
+            "target": {
+              "cell": "a7c683df-e17d-4974-b0de-e368e8753afa"
+            },
+            "vertices": [
+              {
+                "x": 360,
+                "y": 120
+              }
+            ]
+          },
+          {
+            "shape": "flow",
+            "attrs": {
+              "line": {
+                "stroke": "#333333",
+                "targetMarker": {
+                  "name": "block"
+                },
+                "sourceMarker": {
+                  "name": ""
+                },
+                "strokeDasharray": null
+              }
+            },
+            "width": 200,
+            "height": 100,
+            "zIndex": 10,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Flow",
+              "name": "4.2 details for a new menu item",
+              "description": "",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "isBidirectional": false,
+              "isEncrypted": false,
+              "isPublicNetwork": false,
+              "protocol": "",
+              "threats": [],
+              "trustBoundaryIds": []
+            },
+            "labels": [
+              "4.2 details for a new menu item"
+            ],
+            "id": "29c84d1b-6c0c-421f-95af-ee9b56490d1f",
+            "source": {
+              "cell": "bd6feb78-cf90-4746-a207-1707ef444f8b"
+            },
+            "target": {
+              "cell": "a7c683df-e17d-4974-b0de-e368e8753afa"
+            },
+            "vertices": [
+              {
+                "x": 360,
+                "y": 200
+              }
+            ]
+          },
+          {
+            "shape": "flow",
+            "attrs": {
+              "line": {
+                "stroke": "#333333",
+                "targetMarker": {
+                  "name": "block"
+                },
+                "sourceMarker": {
+                  "name": ""
+                },
+                "strokeDasharray": null
+              }
+            },
+            "width": 200,
+            "height": 100,
+            "zIndex": 10,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Flow",
+              "name": "4.4 new menu item data",
+              "description": "",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "isBidirectional": false,
+              "isEncrypted": false,
+              "isPublicNetwork": false,
+              "protocol": "",
+              "threats": [],
+              "trustBoundaryIds": []
+            },
+            "labels": [
+              "4.4 new menu item data"
+            ],
+            "id": "bc354102-9655-4bf1-adb9-eef924b54cf2",
+            "source": {
+              "cell": "a7c683df-e17d-4974-b0de-e368e8753afa"
+            },
+            "target": {
+              "cell": "fda1b61e-382f-427d-8e87-a50e5b4b6815"
+            },
+            "vertices": []
+          },
+          {
+            "shape": "flow",
+            "attrs": {
+              "line": {
+                "stroke": "#333333",
+                "targetMarker": {
+                  "name": "block"
+                },
+                "sourceMarker": {
+                  "name": ""
+                },
+                "strokeDasharray": null
+              }
+            },
+            "width": 200,
+            "height": 100,
+            "zIndex": 10,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Flow",
+              "name": "4.6 confirmation of the successful menu item addition",
+              "description": "",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "isBidirectional": false,
+              "isEncrypted": false,
+              "isPublicNetwork": false,
+              "protocol": "",
+              "threats": [],
+              "trustBoundaryIds": []
+            },
+            "labels": [
+              "4.6 confirmation of the successful menu item addition"
+            ],
+            "id": "068793bb-943e-4d30-a373-e1b7025f442e",
+            "source": {
+              "cell": "a7c683df-e17d-4974-b0de-e368e8753afa"
+            },
+            "target": {
+              "cell": "bd6feb78-cf90-4746-a207-1707ef444f8b"
+            },
+            "vertices": [
+              {
+                "x": 360,
+                "y": 380
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "diagramTop": 4,
+    "reviewer": "",
+    "threatTop": 128
+  }
+}
